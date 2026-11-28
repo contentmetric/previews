@@ -1,0 +1,60 @@
+/* Fixy hand CSS: the reset the reference runs on top of the browser defaults, plus the page shell and the motion. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(255, 255, 255); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+
+/* Page shell, measured on the reference: the layout root is a centred flex column, clipped, at least one screen tall. */
+#main { position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; background: rgb(255, 255, 255); }
+#main > main { display: contents; }
+/* The header floats over the page (fixed, full width, z-index 1). */
+.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1; }
+
+/* Spring easings (bounce 0.2) as CSS easings: 1.4 s for the scroll reveals, 0.4 s for the header. */
+:root { --spring: linear(0, 0.0107, 0.0395, 0.0818, 0.1338, 0.1924, 0.255, 0.3193, 0.3837, 0.4469, 0.5078, 0.5656, 0.6199, 0.6702, 0.7164, 0.7585, 0.7964, 0.8303, 0.8604, 0.8868, 0.9099, 0.9298, 0.9468, 0.9613, 0.9734, 0.9834, 0.9916, 0.9982, 1.0035, 1.0075, 1.0105, 1.0126, 1.014, 1.0148, 1.0151, 1.0151, 1.0147, 1.0142, 1.0134, 1.0126, 1.0116, 1.0107, 1.0097, 1.0087, 1.0078, 1.0069, 1.006, 1.0053, 1.0045, 1.0039, 1.0033, 1.0027, 1.0023, 1.0018, 1.0015, 1.0012, 1.0009, 1.0007, 1.0005, 1); --spring-q: linear(0, 0.0107, 0.0395, 0.0818, 0.1338, 0.1924, 0.255, 0.3193, 0.3837, 0.4469, 0.5078, 0.5656, 0.6199, 0.6702, 0.7164, 0.7585, 0.7964, 0.8303, 0.8604, 0.8868, 0.9099, 0.9298, 0.9468, 0.9613, 0.9734, 0.9834, 0.9916, 0.9982, 1.0035, 1.0075, 1.0105, 1.0126, 1.014, 1.0148, 1.0151, 1.0151, 1.0147, 1.0142, 1.0134, 1.0126, 1.0116, 1.0107, 1.0097, 1.0087, 1.0078, 1.0069, 1.006, 1.0053, 1.0045, 1.0039, 1.0033, 1.0027, 1.0023, 1.0018, 1.0015, 1.0012, 1.0009, 1.0007, 1.0005, 1); }
+
+/* ---------- scroll reveals: rise 50px and fade in once any pixel is in view (spring 1.4 s) ---------- */
+.js [data-appear] { opacity: 0; transform: translateY(50px); transition: opacity 1.4s var(--spring), transform 1.4s var(--spring); }
+.js [data-appear].in { opacity: 1; transform: none; }
+
+/* ---------- load entrance: the header drops in from -50px, the hero text rises from 50px (same spring, 1.4 s, after 0.04 s) ---------- */
+@keyframes fixy-drop { from { opacity: 0.001; transform: translateY(-50px); } to { opacity: 1; transform: none; } }
+@keyframes fixy-rise { from { opacity: 0.001; transform: translateY(50px); } to { opacity: 1; transform: none; } }
+.js .site-header { animation: fixy-drop 1.4s var(--spring) 0.04s backwards; }
+.js .hero-inner { animation: fixy-rise 1.4s var(--spring) 0.04s backwards; }
+
+/* ---------- header states ---------- */
+.site-header section { transition: background-color .4s var(--spring-q), backdrop-filter .4s var(--spring-q), height .4s var(--spring-q); }
+/* scrolled past the hero (scrollY > 897): white 50 percent glass, dark wordmark and links */
+.site-header.is-scrolled section { background-color: rgba(255, 255, 255, 0.5); backdrop-filter: blur(15px); }
+.desktop-text, .text, .desktop-text-2-a, .desktop-desktop-text-2-a, .phone-closed-text-a, .phone-closed-phone-closed-text-a { transition: color .4s var(--spring-q); }
+.site-header.is-scrolled .desktop-text, .site-header.is-scrolled .phone-closed:not(.is-open) .text { color: rgb(17, 25, 29); }
+.site-header.is-scrolled .desktop-text-2-a, .site-header.is-scrolled .desktop-desktop-text-2-a { color: rgb(17, 25, 29); }
+/* phone menu: the bar grows to 353.6px, dark background, links 24px apart, hamburger becomes a cross */
+.close-icon { display: none; aspect-ratio: 1 / 1; width: 24px; height: auto; position: relative; flex: 0 0 auto; }
+@media (max-width: 809.98px) {
+  .site-header .phone-closed.is-open { height: 353.6px; background-color: rgb(17, 25, 29); backdrop-filter: none; }
+  .site-header .phone-closed.is-open .navigation-links { gap: 24px; }
+  .phone-closed.is-open .menu-icon { display: none; }
+  .phone-closed.is-open .close-icon { display: block; }
+  .navigation-links { transition: gap .4s var(--spring-q); }
+}
+
+/* ---------- hovers (spring 0.4 s on colours; links underline at once) ---------- */
+.desktop-secondary, .secondary, .services-secondary, .primary, .variant-1 { transition: background-color .4s var(--spring-q); }
+.desktop-secondary .desktop-hero-quote-label p, .secondary p, .services-secondary p { transition: color .4s var(--spring-q); }
+.desktop-secondary:hover, .secondary:hover, .services-secondary:hover { background-color: rgb(17, 25, 29); }
+.desktop-secondary:hover p, .desktop-secondary:hover span, .secondary:hover p, .secondary:hover span, .services-secondary:hover p, .services-secondary:hover span { color: rgb(247, 247, 247); }
+.desktop-secondary:hover svg path, .secondary:hover svg path, .services-secondary:hover svg path { stroke: rgb(247, 247, 247); }
+.desktop-secondary:hover > div:first-child, .secondary:hover > div:first-child, .services-secondary:hover > div:first-child { filter: invert(0.97); }
+.primary:hover { background-color: rgb(235, 197, 0); }
+.variant-1:hover { background-color: rgb(209, 215, 216); }
+.desktop-text-2-a:hover, .desktop-desktop-text-2-a:hover, .phone-closed-text-a:hover, .phone-closed-phone-closed-text-a:hover,
+.desktop-text-7-a:hover, .desktop-desktop-text-7-a:hover, .desktop-text-8-a:hover { text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-appear] { transform: none; transition: opacity .2s linear; }
+  .js .site-header, .js .hero-inner { animation: none; }
+  .site-header section, .site-header section * { transition: none; }
+}

@@ -1,0 +1,91 @@
+/* Home of Hair hand CSS: reset and page shell, measured on the reference. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(250, 243, 240); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+#main { position: relative; width: 100%; }
+#main > main { position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; background: rgb(250, 243, 240); }
+#main > .block-div { display: block; height: 60px; position: fixed; top: 0; left: 0; width: 100%; z-index: 100; }
+html { scroll-behavior: smooth; }
+.cp-tv .cp-tv-p { display: none; }
+@media (max-width: 809.98px) { .cp-tv .cp-tv-d { display: none; } .cp-tv .cp-tv-p { display: inline; } }
+@media (max-width: 809.98px) { .br.cp-d { display: none; } }
+.hero-section-hero-section-hero-div-2, .hero-section-hero-section-hero-div-3 { background-image: linear-gradient(rgb(250, 243, 240) 5%, rgba(0, 0, 0, 0) 54.2212%); }
+
+/* ---- motion (decoded from the reference) ---- */
+/* appear on view: start state, then .in runs a spring (bounce .2) or a tween; --ad / --ae are set per element by site.js */
+.js [data-appear] { opacity: .001; transform: translateY(150px); }
+.js [data-appear][data-appear-y="0"] { transform: none; }
+.js [data-appear].in { opacity: 1; transform: none; transition: opacity var(--ad, 1s) var(--ae, ease), transform var(--ad, 1s) var(--ae, ease); }
+/* text effect: every token blurs in (blur 10px, y 10px, opacity .001 -> 1), spring bounce 0 */
+.js .fx-t { display: inline-block; opacity: .001; filter: blur(10px); transform: translateY(10px); }
+.js .fx-t.in { opacity: 1; filter: blur(0px); transform: none; transition: opacity var(--fd) var(--fe) var(--dl), filter var(--fd) var(--fe) var(--dl), transform var(--fd) var(--fe) var(--dl); }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-appear], .js .fx-t { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+}
+/* tickers: site.js moves the list with translateX */
+[data-ticker] { will-change: transform; }
+
+/* buttons: fill grows from the arrow to 120% of the button, text slides left, arrow slides next to the text */
+body [class$="bg-fill"] { left: calc(100% - 40px); right: auto; top: 10px; bottom: auto; width: 30px; height: calc(100% - 20px); transition: left .5s cubic-bezier(.44,0,.56,1), top .5s cubic-bezier(.44,0,.56,1), width .5s cubic-bezier(.44,0,.56,1), height .5s cubic-bezier(.44,0,.56,1), opacity .5s cubic-bezier(.44,0,.56,1); }
+body .hv > [class$="bg-fill"] { left: -10%; top: -10%; width: 120%; height: 120%; opacity: 1; }
+body [class$="bg-fill"] ~ div { transition: transform .5s cubic-bezier(.44,0,.56,1), background-color .5s cubic-bezier(.44,0,.56,1); }
+body .hv > [class$="bg-fill"] ~ div { background-color: rgb(255, 255, 255); }
+body .hv > :first-child { transition: transform .5s cubic-bezier(.44,0,.56,1); }
+body .hero-section-primary-2 { transition: background-color .5s cubic-bezier(.44,0,.56,1); }
+body .hero-section-primary-2.hv { background-color: rgb(0, 0, 0); }
+body .hero-section-primary-2::after { transition: border-color .5s cubic-bezier(.44,0,.56,1); }
+body .hero-section-primary-2.hv::after { border-color: rgb(250, 243, 240); }
+body .hero-section-primary-2 p { transition: color .5s cubic-bezier(.44,0,.56,1); }
+body .hero-section-primary-2.hv p { color: rgb(250, 243, 240); }
+
+/* service cards and submit buttons */
+body .service-card-default, body .tablet { transition: background-color .3s ease; }
+body .service-card-default p, body .tablet p { transition: color .3s ease; }
+body .service-card-default:hover, body .tablet:hover { background-color: rgb(92, 52, 50); }
+body .service-card-default:hover p, body .tablet:hover p { color: rgb(255, 255, 255); }
+body .service-card-default:hover > div > div:last-child p { color: rgb(250, 243, 240); }
+body .tablet:hover > div > div:last-child p { color: rgb(255, 255, 255); }
+body button[type="submit"] { transition: background-color .3s ease; }
+body button[type="submit"]:hover { background-color: rgba(51, 51, 51, .85); }
+
+/* phone / tablet menu: the closed bar grows to hold the links; the burger turns into a cross */
+.mm-panel { display: none; }
+@media (max-width: 1199.98px) {
+  body .mobile-closed { transition: height .3s cubic-bezier(.44,0,.56,1); }
+  body .mobile-closed.mm-open { height: 357px; justify-content: flex-start; }
+  body .mm-panel { display: flex; flex-direction: column; gap: 10px; position: absolute; left: 20px; right: 20px; top: 69px; visibility: hidden; }
+  body .mobile-closed.mm-open .mm-panel { visibility: visible; }
+  body .mm-links { display: flex; flex-direction: column; gap: 20px; }
+  body .mm-link { display: block; height: 18px; line-height: 18px; font-family: "Instrument Sans", sans-serif; font-weight: 500; font-size: 15px; color: rgb(0, 0, 0); text-decoration: none; white-space: nowrap; }
+  body .mm-book { display: flex; align-items: center; justify-content: center; width: 102px; height: 42px; margin: 4px 0 4px 3px; background: rgb(0, 0, 0); border: 1px solid rgb(92, 52, 50); font-family: Switzer, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.25em; color: rgb(250, 243, 240); text-decoration: none; }
+  body .block-mobile-closed-div-div { cursor: pointer; }
+  body .mobile-closed.mm-open .block-mobile-closed-div-div { -webkit-mask: url("data:image/svg+xml,<svg display='block' role='presentation' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M 0 0 L 18 18 M 18 0 L 0 18' fill='transparent' stroke-width='2' stroke-linecap='round' stroke='rgb(0,0,0)' transform='translate(3 3)'/></svg>") 50% 50% no-repeat alpha, none; mask: url("data:image/svg+xml,<svg display='block' role='presentation' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M 0 0 L 18 18 M 18 0 L 0 18' fill='transparent' stroke-width='2' stroke-linecap='round' stroke='rgb(0,0,0)' transform='translate(3 3)'/></svg>") 50% 50% no-repeat alpha, none; }
+}
+
+/* form fields: the grey wash behind each field, and the inner space of the message box */
+body form div:has(> input:not([type="hidden"])), body form div:has(> select), body form div:has(> textarea) { background-color: rgba(187, 187, 187, 0.15); }
+body form textarea:not(.x) { padding: 12px; }
+
+/* form select and date: match the reference look */
+body form select { appearance: none; -webkit-appearance: none; color: #8d8d8d; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23666' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; }
+body form input[type="date"]::-webkit-calendar-picker-indicator { display: none; }
+body form input[type="date"] { color: #8d8d8d; }
+
+/* gift cards: the reference has a middle fan spread between 480 and 767px */
+@media (min-width: 480px) and (max-width: 767.98px) {
+  body .block-block-block-block-div-7 { transform: translateX(-185px) scale(0.9) rotate(-14deg); }
+  body .block-block-block-block-div-10 { transform: translateX(-160px) scale(0.95) rotate(-7deg); }
+  body .block-block-block-block-div-13 { transform: translateX(160px) scale(0.95) rotate(7deg); }
+  body .block-block-block-block-div-14 { transform: translateX(185px) scale(0.9) rotate(14deg); }
+}
+@media (min-width: 768px) and (max-width: 809.98px) {
+  body .block-block-block-block-div-7 { transform: translateX(-230px) scale(0.9) rotate(-16deg); }
+  body .block-block-block-block-div-10 { transform: translateX(-200px) scale(0.95) rotate(-8deg); }
+  body .block-block-block-block-div-13 { transform: translateX(200px) scale(0.95) rotate(8deg); }
+  body .block-block-block-block-div-14 { transform: translateX(230px) scale(0.9) rotate(16deg); }
+}
+
+/* phone ticker: the exported per-item offset is a frozen mid-animation value; the script slides the whole strip */
+@media (max-width:1199.98px){[data-ticker]>li,[data-ticker] li{transform:none!important}}

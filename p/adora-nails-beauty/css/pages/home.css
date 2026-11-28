@@ -1,0 +1,415 @@
+/* home page styles (generated). */
+.hero { overflow:clip; height:100vh; min-height:640px; flex-direction:column; align-items:center; width:100%; display:flex; position:relative; padding:96px 48px; gap:0px; flex:0 0 auto; place-content:center; }
+.hero-div { position:absolute; border-radius:inherit; inset:0; }
+.img { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+.container { flex-direction:column; align-items:flex-start; width:100%; max-width:1080px; height:min-content; display:flex; position:relative; padding:0px; gap:32px; flex:0 0 auto; place-content:flex-start; }
+.content { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:48px; flex:0 0 auto; }
+.block-text-4 { flex-direction:column; align-items:flex-start; width:50%; height:min-content; display:flex; position:relative; padding:0px; gap:24px; flex:0 0 auto; place-content:flex-start; }
+.block-text-5 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.block-text-5-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.block-heading-2 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:72px; letter-spacing:-2.88px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.06em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.block-heading-2-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:72px; letter-spacing:-2.88px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.06em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.block-text-6 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; max-width:400px; height:auto; position:relative; flex:0 0 auto; }
+.block-text-7 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:400; color:rgb(84, 74, 69); font-size:16px; letter-spacing:-0.32px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.6em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.hero-actions { overflow:clip; height:min-content; flex-wrap:wrap; align-items:flex-start; width:100%; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:flex-start; }
+.block-text-8 { width:auto; height:auto; position:relative; flex:0 0 auto; }
+.primary { gap:16px; overflow:clip; cursor:pointer; align-items:center; height:min-content; width:min-content; text-decoration-line:none; text-decoration-thickness:initial; text-decoration-style:initial; text-decoration-color:initial; display:flex; position:relative; background-color:rgb(100, 78, 67); padding:16px 24px; place-content:center; border-radius:6px; }
+.label { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:nowrap; width:auto; height:auto; position:relative; flex:0 0 auto; }
+.block-text-9 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:nowrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:400; color:rgb(248, 245, 239); font-size:14px; letter-spacing:-0.28px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(248, 245, 239); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.55em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(248, 245, 239); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.secondary { gap:16px; overflow:clip; cursor:pointer; align-items:center; height:min-content; width:min-content; text-decoration-line:none; text-decoration-thickness:initial; text-decoration-style:initial; text-decoration-color:initial; display:flex; position:relative; background-color:rgba(0, 0, 0, 0); padding:16px 24px; place-content:center; border-radius:6px; }
+.secondary::after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; border-style:solid; border-width:1px 1px 1px 1px; border-color:rgb(100, 78, 67); }
+.services { overflow:clip; background-color:rgb(239, 232, 223); height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:80px 48px; gap:0px; flex:0 0 auto; }
+.services-content { overflow:clip; max-width:1080px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; }
+.services-heading { overflow:clip; max-width:640px; height:min-content; flex-direction:column; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:center; }
+.services-text { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:center; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.services-heading-2 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:48px; letter-spacing:-1.68px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.12em; text-align:center; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.services-text-2 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:400; color:rgb(84, 74, 69); font-size:16px; letter-spacing:-0.32px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.6em; text-align:center; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.service-collection { overflow:clip; height:min-content; grid-template-columns:repeat(3, minmax(50px, 1fr)); grid-auto-rows:min-content; justify-content:center; width:100%; display:grid; position:relative; padding:0px; gap:32px; flex:0 0 auto; }
+.service-link { overflow:clip; height:min-content; flex-direction:column; align-self:start; justify-self:start; align-items:flex-start; width:100%; text-decoration-line:none; text-decoration-thickness:initial; text-decoration-style:initial; text-decoration-color:initial; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:flex-start; }
+.service-link-div { display:contents; }
+.service-card { width:100%; height:auto; position:relative; flex:0 0 auto; }
+.service { gap:16px; align-items:flex-start; flex-direction:column; height:min-content; display:flex; position:relative; background-color:rgb(239, 232, 223); width:100%; padding:0px; place-content:flex-start; }
+.service-photograph { overflow:clip; height:260px; flex-direction:column; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.service-photograph-zoom { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.service-photograph-zoom-div { position:absolute; border-radius:inherit; inset:0; }
+.services-img { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+.card { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.services-heading-3 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:30px; letter-spacing:-0.75px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.2em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.services-heading-3-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:500; color:rgb(37, 29, 27); font-size:30px; letter-spacing:-0.75px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.2em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.body { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.services-text-3 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:14px; letter-spacing:-0.28px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.55em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.services-text-3-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:14px; letter-spacing:-0.28px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.55em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.services-img-2 { display:block; width:100%; height:100%; border-radius:inherit; object-position:42.9% 76%; object-fit:cover; }
+.our-works-text { overflow:clip; background-color:rgb(248, 245, 239); height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:80px 48px; gap:0px; flex:0 0 auto; }
+.our-works-content { overflow:clip; max-width:1080px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; }
+.our-works-content-div { display:contents; }
+.masonry-gallery { overflow:clip; height:min-content; width:100%; display:grid; position:relative; grid-template-columns:repeat(3, 1fr); padding:0px; gap:24px; flex:0 0 auto; }
+.masonry-gallery-div { display:flex; flex-direction:column; row-gap:24px; width:100%; }
+.nude-manicure { overflow:clip; cursor:zoom-in; height:340px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.nude-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.nude-manicure-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.shimmer-nail-art { display:none; }
+.shimmer-nail-art-photo { display:none; }
+.shimmer-nail-art-div { display:none; }
+.our-works-img { display:none; }
+.olive-gel-manicure { display:none; }
+.olive-gel-manicure-photo { display:none; }
+.olive-gel-manicure-div { display:none; }
+.soft-blush-nails { overflow:clip; cursor:zoom-in; height:280px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.soft-blush-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.soft-blush-nails-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-img-2 { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+.glitter-manicure { overflow:clip; cursor:zoom-in; height:400px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.glitter-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.glitter-manicure-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.detailed-manicure { display:none; }
+.detailed-manicure-photo { display:none; }
+.detailed-manicure-photo-div { display:none; }
+.red-manicure { display:none; }
+.red-manicure-photo { display:none; }
+.red-manicure-photo-div { display:none; }
+.dark-manicure { overflow:clip; cursor:zoom-in; height:300px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.dark-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.dark-manicure-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.french-pedicure { overflow:clip; cursor:zoom-in; height:260px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.french-pedicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.french-pedicure-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-soft-blush-nails { display:none; }
+.our-works-soft-blush-nails-photo { display:none; }
+.our-works-soft-div { display:none; }
+.french-tip-nails { display:none; }
+.french-tip-nails-photo { display:none; }
+.french-tip-nails-div { display:none; }
+.our-works-olive-gel-manicure { overflow:clip; cursor:zoom-in; height:380px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-olive-gel-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-olive-div { position:absolute; border-radius:inherit; inset:0; }
+.pink-polish { overflow:clip; cursor:zoom-in; height:280px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.pink-polish-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.pink-polish-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-dark-manicure { display:none; }
+.our-works-dark-manicure-photo { display:none; }
+.our-works-dark-div { display:none; }
+.painted-nails { display:none; }
+.painted-nails-photo { display:none; }
+.painted-nails-photo-div { display:none; }
+.our-works-red-manicure { overflow:clip; cursor:zoom-in; height:380px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-red-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-red-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-masonry-gallery-div { display:flex; flex-direction:column; row-gap:24px; width:100%; }
+.our-works-shimmer-nail-art { overflow:clip; cursor:zoom-in; height:400px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-shimmer-nail-art-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-shimmer-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-french-tip-nails { overflow:clip; cursor:zoom-in; height:300px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-french-tip-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-french-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-detailed-manicure { overflow:clip; cursor:zoom-in; height:340px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-detailed-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-detailed-div { position:absolute; border-radius:inherit; inset:0; }
+.our-works-painted-nails { overflow:clip; cursor:zoom-in; height:260px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+.our-works-painted-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; }
+.our-works-painted-div { position:absolute; border-radius:inherit; inset:0; }
+.about-about { overflow:clip; background-color:rgb(239, 232, 223); height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:80px 48px; gap:0px; flex:0 0 auto; }
+.about-content { overflow:clip; max-width:1080px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; }
+.benefits { overflow:clip; height:min-content; flex-direction:column; align-items:flex-start; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; place-content:flex-start; }
+.skilled-technicians-split { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:48px; flex:0 0 auto; }
+.skilled-technicians-content { flex-direction:column; align-items:flex-start; width:1px; height:min-content; display:flex; position:relative; padding:0px; gap:32px; flex:1 0 0px; place-content:flex-start; }
+.skilled-technicians-content-div { display:contents; }
+.about-text { width:100%; height:auto; position:relative; flex:0 0 auto; }
+.about-variant-1 { gap:16px; overflow:clip; align-items:flex-start; height:min-content; flex-direction:column; display:flex; position:relative; width:100%; padding:0px; place-content:flex-start; border-radius:16px; }
+.benefit-icon { -webkit-mask:none; mask:none; aspect-ratio:1 / 1; display:block; width:28px; height:auto; position:relative; flex:0 0 auto; }
+.considered-shaping-and-attention-to { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.highlights { flex-direction:column; align-items:flex-start; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:flex-start; }
+.about-text-2 { align-items:flex-start; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:flex-start; }
+.about-text-3 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:1px; height:auto; position:relative; flex:1 0 0px; }
+.image-wrap { width:1px; height:600px; position:relative; flex:1 0 0px; border-radius:16px; overflow:hidden; }
+.benefit-photo { width:516px; position:absolute; top:0px; bottom:0px; left:calc(50% - 258px); flex:0 0 auto; border-radius:16px; }
+.benefit-photo-div { position:absolute; border-radius:inherit; inset:0; }
+.premium-materials-split { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:48px; flex:0 0 auto; }
+.premium-materials-content { flex-direction:column; align-items:flex-start; width:1px; height:min-content; display:flex; position:relative; padding:0px; gap:32px; flex:1 0 0px; place-content:flex-start; }
+.premium-materials-content-div { display:contents; }
+.skilled-technicians { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.calm-and-clean-space-split { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:48px; flex:0 0 auto; }
+.calm-and-clean-space-content { flex-direction:column; align-items:flex-start; width:1px; height:min-content; display:flex; position:relative; padding:0px; gap:32px; flex:1 0 0px; place-content:flex-start; }
+.calm-and-clean-div { display:contents; }
+.testimonials { overflow:clip; background-color:rgb(248, 245, 239); height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:80px 48px; gap:0px; flex:0 0 auto; }
+.testimonials-content { overflow:clip; max-width:1080px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; }
+.draft-testimonials-replace-with-approv { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-content-div { display:contents; }
+.testimonial-grid { width:100%; max-width:1080px; height:min-content; display:grid; position:relative; grid-template-columns:repeat(3, 1fr); padding:0px; gap:24px; flex:0 0 auto; }
+.client-story { display:none; }
+.testimonials-variant-1 { display:none; }
+.five-star-rating { display:none; }
+.star { display:none; }
+.testimonials-content-2 { display:none; }
+.the-best-nail-studio-i { display:none; }
+.testimonials-text { display:none; }
+.testimonials-text-span { display:none; }
+.customer { display:none; }
+.customer-portrait { display:none; }
+.portrait { display:none; }
+.portrait-div { display:none; }
+.testimonials-img { display:none; }
+.dewi-s-supplied-reference-quote { display:none; }
+.testimonials-text-2 { display:none; }
+.testimonials-text-2-span { display:none; }
+.city { display:none; }
+.testimonial-grid-div { display:flex; flex-direction:column; row-gap:24px; width:100%; }
+.testimonials-client-story { align-self:start; justify-self:start; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-variant-1-2 { overflow:clip; height:min-content; flex-direction:column; align-items:flex-start; display:flex; position:relative; background-color:rgb(239, 232, 223); width:100%; padding:28px; gap:64px; place-content:flex-start; border-radius:10px; }
+.testimonials-five-star-rating { align-items:flex-start; width:min-content; height:min-content; display:flex; position:relative; padding:0px; gap:4px; flex:0 0 auto; place-content:flex-start; }
+.testimonials-star { -webkit-mask:none; mask:none; aspect-ratio:1 / 1; display:block; width:16px; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-content-3 { flex-direction:column; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:center; }
+.testimonials-the-best-nail-studio-i { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-text-3 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:21px; letter-spacing:-0.42px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.testimonials-text-3-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:21px; letter-spacing:-0.42px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.testimonials-customer { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:12px; flex:0 0 auto; }
+.testimonials-customer-portrait { overflow:clip; height:64px; flex-direction:column; align-items:center; width:64px; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:100px; }
+.testimonials-portrait { width:100%; height:100%; position:relative; flex:0 0 auto; border-radius:100px; }
+.testimonials-portrait-div { position:absolute; border-radius:inherit; inset:0; }
+.testimonials-img-2 { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+.testimonials-dewi-s-supplied-reference-quote { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:1px; height:auto; position:relative; flex:1 0 0px; }
+.testimonials-text-4 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.testimonials-text-4-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.testimonials-city { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-client-story-2 { display:none; }
+.testimonials-variant-1-3 { display:none; }
+.testimonials-five-star-rating-2 { display:none; }
+.testimonials-star-2 { display:none; }
+.testimonials-content-4 { display:none; }
+.testimonials-the-best-nail-studio-i-2 { display:none; }
+.testimonials-text-5 { display:none; }
+.testimonials-text-5-span { display:none; }
+.testimonials-customer-2 { display:none; }
+.testimonials-customer-portrait-2 { display:none; }
+.testimonials-portrait-2 { display:none; }
+.testimonials-portrait-2-div { display:none; }
+.testimonials-img-3 { display:none; }
+.testimonials-dewi-s-supplied-reference-quote-2 { display:none; }
+.testimonials-text-6 { display:none; }
+.testimonials-text-6-span { display:none; }
+.testimonials-city-2 { display:none; }
+.testimonials-testimonial-grid-div { display:flex; flex-direction:column; row-gap:24px; width:100%; }
+.testimonials-client-story-3 { align-self:start; justify-self:start; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-variant-1-4 { overflow:clip; height:min-content; flex-direction:column; align-items:flex-start; display:flex; position:relative; background-color:rgb(239, 232, 223); width:100%; padding:28px; gap:64px; place-content:flex-start; border-radius:10px; }
+.testimonials-five-star-rating-3 { align-items:flex-start; width:min-content; height:min-content; display:flex; position:relative; padding:0px; gap:4px; flex:0 0 auto; place-content:flex-start; }
+.testimonials-star-3 { -webkit-mask:none; mask:none; aspect-ratio:1 / 1; display:block; width:16px; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-content-5 { flex-direction:column; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:center; }
+.testimonials-the-best-nail-studio-i-3 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.testimonials-text-7 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:21px; letter-spacing:-0.42px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.testimonials-text-7-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:21px; letter-spacing:-0.42px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.testimonials-customer-3 { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:12px; flex:0 0 auto; }
+.testimonials-customer-portrait-3 { overflow:clip; height:64px; flex-direction:column; align-items:center; width:64px; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:100px; }
+.testimonials-portrait-3 { width:100%; height:100%; position:relative; flex:0 0 auto; border-radius:100px; }
+.testimonials-portrait-3-div { position:absolute; border-radius:inherit; inset:0; }
+.testimonials-dewi-s-supplied-reference-quote-3 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:1px; height:auto; position:relative; flex:1 0 0px; }
+.testimonials-text-8 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; }
+.testimonials-text-8-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; }
+.testimonials-city-3 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+.faq { overflow:clip; background-color:rgb(239, 232, 223); height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:80px 48px; gap:0px; flex:0 0 auto; }
+.faq-content { overflow:clip; max-width:1080px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:64px; flex:0 0 auto; }
+.faq-list { flex-direction:column; align-items:flex-start; width:100%; max-width:800px; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:flex-start; }
+.contact { overflow:clip; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:112px 48px; gap:0px; flex:0 0 auto; }
+.contact-div { position:absolute; border-radius:inherit; inset:0; }
+.contact-content { overflow:clip; background-color:rgb(248, 245, 239); max-width:800px; height:min-content; flex-direction:column; align-content:center; justify-content:flex-start; align-items:center; width:100%; display:flex; position:relative; padding:24px 32px; gap:32px; flex:0 0 auto; border-radius:8px; }
+.contact-content-div { display:contents; }
+
+@media (max-width: 1199.98px) {
+  .hero { min-height:580px; padding:72px 32px; }
+  .content { gap:32px; }
+  .block-text-4 { width:62%; }
+  .block-heading-2 { font-size:60px; letter-spacing:-2.4px; }
+  .block-heading-2-span { font-size:60px; letter-spacing:-2.4px; }
+  .services { padding:64px 32px; }
+  .services-heading-2 { font-size:44px; letter-spacing:-1.54px; }
+  .service-collection { grid-template-columns:repeat(2, minmax(50px, 1fr)); }
+  .our-works-text { padding:64px 32px; }
+  .masonry-gallery { grid-template-columns:repeat(2, 1fr); gap:16px; }
+  .masonry-gallery-div { row-gap:16px; }
+  .nude-manicure { height:300px; }
+  .shimmer-nail-art { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:360px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .shimmer-nail-art-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .shimmer-nail-art-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .our-works-img { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+  .olive-gel-manicure { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:300px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .olive-gel-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .olive-gel-manicure-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .soft-blush-nails { display:none; }
+  .soft-blush-nails-photo { display:none; }
+  .soft-blush-nails-div { display:none; }
+  .our-works-img-2 { display:none; }
+  .glitter-manicure { height:360px; }
+  .detailed-manicure { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:300px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .detailed-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .detailed-manicure-photo-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .red-manicure { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:360px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .red-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .red-manicure-photo-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .dark-manicure { display:none; }
+  .dark-manicure-photo { display:none; }
+  .dark-manicure-photo-div { display:none; }
+  .french-pedicure { height:240px; }
+  .our-works-soft-blush-nails { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:260px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .our-works-soft-blush-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .our-works-soft-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .french-tip-nails { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:240px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .french-tip-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .french-tip-nails-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .our-works-olive-gel-manicure { display:none; }
+  .our-works-olive-gel-manicure-photo { display:none; }
+  .our-works-olive-div { display:none; }
+  .pink-polish { height:260px; }
+  .our-works-dark-manicure { overflow:clip; cursor:zoom-in; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; height:240px; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .our-works-dark-manicure-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .our-works-dark-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .painted-nails { overflow:clip; cursor:zoom-in; height:260px; flex-direction:column; align-self:start; justify-self:start; align-items:center; width:100%; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:16px; }
+  .painted-nails-photo { width:100%; height:100%; position:relative; flex:0 0 auto; display:revert; }
+  .painted-nails-photo-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .our-works-red-manicure { display:none; }
+  .our-works-red-manicure-photo { display:none; }
+  .our-works-red-div { display:none; }
+  .our-works-masonry-gallery-div { display:none; }
+  .our-works-shimmer-nail-art { display:none; }
+  .our-works-shimmer-nail-art-photo { display:none; }
+  .our-works-shimmer-div { display:none; }
+  .our-works-french-tip-nails { display:none; }
+  .our-works-french-tip-nails-photo { display:none; }
+  .our-works-french-div { display:none; }
+  .our-works-detailed-manicure { display:none; }
+  .our-works-detailed-manicure-photo { display:none; }
+  .our-works-detailed-div { display:none; }
+  .our-works-painted-nails { display:none; }
+  .our-works-painted-nails-photo { display:none; }
+  .our-works-painted-div { display:none; }
+  .about-about { padding:64px 32px; }
+  .skilled-technicians-split { gap:24px; }
+  .premium-materials-split { gap:24px; }
+  .calm-and-clean-space-split { gap:24px; }
+  .testimonials { padding:64px 32px; }
+  .testimonial-grid { grid-template-columns:repeat(2, 1fr); }
+  .testimonials-text-3 { font-size:17px; letter-spacing:-0.34px; }
+  .testimonials-text-3-span { font-size:17px; letter-spacing:-0.34px; }
+  .testimonials-client-story-2 { align-self:start; justify-self:start; width:100%; height:auto; position:relative; flex:0 0 auto; display:revert; }
+  .testimonials-variant-1-3 { overflow:clip; height:min-content; flex-direction:column; align-items:flex-start; display:flex; position:relative; background-color:rgb(239, 232, 223); width:100%; padding:28px; gap:64px; place-content:flex-start; border-radius:10px; }
+  .testimonials-five-star-rating-2 { align-items:flex-start; width:min-content; height:min-content; display:flex; position:relative; padding:0px; gap:4px; flex:0 0 auto; place-content:flex-start; }
+  .testimonials-star-2 { -webkit-mask:none; mask:none; aspect-ratio:1 / 1; display:block; width:16px; height:auto; position:relative; flex:0 0 auto; }
+  .testimonials-content-4 { flex-direction:column; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:center; }
+  .testimonials-the-best-nail-studio-i-2 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; width:100%; height:auto; position:relative; flex:0 0 auto; }
+  .testimonials-text-5 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:17px; letter-spacing:-0.34px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; display:revert; }
+  .testimonials-text-5-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:17px; letter-spacing:-0.34px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; display:revert; }
+  .testimonials-customer-2 { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:12px; flex:0 0 auto; }
+  .testimonials-customer-portrait-2 { overflow:clip; height:64px; flex-direction:column; align-items:center; width:64px; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:100px; }
+  .testimonials-portrait-2 { width:100%; height:100%; position:relative; flex:0 0 auto; border-radius:100px; display:revert; }
+  .testimonials-portrait-2-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .testimonials-img-3 { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+  .testimonials-dewi-s-supplied-reference-quote-2 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:1px; height:auto; position:relative; flex:1 0 0px; }
+  .testimonials-text-6 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; display:revert; }
+  .testimonials-text-6-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; display:revert; }
+  .testimonials-city-2 { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+  .testimonials-testimonial-grid-div { display:none; }
+  .testimonials-client-story-3 { display:none; }
+  .testimonials-variant-1-4 { display:none; }
+  .testimonials-five-star-rating-3 { display:none; }
+  .testimonials-star-3 { display:none; }
+  .testimonials-content-5 { display:none; }
+  .testimonials-the-best-nail-studio-i-3 { display:none; }
+  .testimonials-text-7 { display:none; }
+  .testimonials-customer-3 { display:none; }
+  .testimonials-customer-portrait-3 { display:none; }
+  .testimonials-portrait-3 { display:none; }
+  .testimonials-portrait-3-div { display:none; }
+  .testimonials-dewi-s-supplied-reference-quote-3 { display:none; }
+  .testimonials-text-8 { display:none; }
+  .testimonials-city-3 { display:none; }
+  .faq { padding:64px 32px; }
+  .contact { padding:64px 32px; }
+}
+
+@media (max-width: 809.98px) {
+  .hero { min-height:640px; padding:64px 24px; }
+  .img { object-position:65% center; }
+  .content { flex-direction:column; }
+  .block-text-4 { width:100%; }
+  .block-heading-2 { font-size:50px; letter-spacing:-2px; }
+  .block-heading-2-span { font-size:50px; letter-spacing:-2px; }
+  .hero-actions { flex-direction:column; }
+  .services { padding:48px 24px; }
+  .service-collection { grid-template-columns:repeat(3, minmax(50px, 1fr)); flex-direction:column; align-items:flex-start; display:flex; gap:24px; place-content:flex-start; justify-content:initial; }
+  .service-link { align-self:unset; }
+  .our-works-text { padding:48px 24px; }
+  .nude-manicure { height:200px; }
+  .shimmer-nail-art { height:240px; }
+  .olive-gel-manicure { height:220px; }
+  .glitter-manicure { height:200px; }
+  .detailed-manicure { height:240px; }
+  .red-manicure { height:220px; }
+  .french-pedicure { height:160px; }
+  .our-works-soft-blush-nails { height:180px; }
+  .french-tip-nails { height:180px; }
+  .pink-polish { height:160px; }
+  .our-works-dark-manicure { height:180px; }
+  .painted-nails { height:180px; }
+  .about-about { padding:48px 24px; }
+  .benefits { gap:48px; }
+  .skilled-technicians-split { flex-direction:column; }
+  .skilled-technicians-content { order:0; width:100%; flex:0 0 auto; }
+  .image-wrap { order:1; width:100%; flex:0 0 auto; }
+  .premium-materials-split { flex-direction:column; }
+  .premium-materials-content { order:0; width:100%; flex:0 0 auto; }
+  .calm-and-clean-space-split { flex-direction:column; }
+  .calm-and-clean-space-content { order:0; width:100%; flex:0 0 auto; }
+  .testimonials { padding:48px 24px; }
+  .testimonial-grid { flex-direction:column; align-items:flex-start; display:flex; place-content:flex-start; grid-template-columns:initial; }
+  .client-story { justify-self:start; width:100%; height:auto; position:relative; align-self:unset; flex:0 0 auto; display:revert; }
+  .testimonials-variant-1 { overflow:clip; height:min-content; flex-direction:column; align-items:flex-start; display:flex; position:relative; background-color:rgb(239, 232, 223); width:100%; padding:28px; gap:64px; place-content:flex-start; border-radius:10px; }
+  .five-star-rating { align-items:flex-start; width:min-content; height:min-content; display:flex; position:relative; padding:0px; gap:4px; flex:0 0 auto; place-content:flex-start; }
+  .star { -webkit-mask:none; mask:none; aspect-ratio:1 / 1; display:block; width:16px; height:auto; position:relative; flex:0 0 auto; }
+  .testimonials-content-2 { flex-direction:column; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:16px; flex:0 0 auto; place-content:center; }
+  .the-best-nail-studio-i { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; width:100%; height:auto; position:relative; flex:0 0 auto; }
+  .testimonials-text { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:16px; letter-spacing:-0.32px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; display:revert; }
+  .testimonials-text-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:pretty; font-family:"Bodoni Moda", serif; font-style:normal; font-weight:400; color:rgb(37, 29, 27); font-size:16px; letter-spacing:-0.32px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(37, 29, 27); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.45em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(37, 29, 27); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; display:revert; }
+  .customer { align-content:center; justify-content:flex-start; align-items:center; width:100%; height:min-content; display:flex; position:relative; padding:0px; gap:12px; flex:0 0 auto; }
+  .customer-portrait { overflow:clip; height:64px; flex-direction:column; align-items:center; width:64px; display:flex; position:relative; padding:0px; gap:0px; flex:0 0 auto; place-content:center; border-radius:100px; }
+  .portrait { width:100%; height:100%; position:relative; flex:0 0 auto; border-radius:100px; display:revert; }
+  .portrait-div { position:absolute; border-radius:inherit; inset:0; display:revert; }
+  .testimonials-img { display:block; width:100%; height:100%; border-radius:inherit; object-position:center; object-fit:cover; }
+  .dewi-s-supplied-reference-quote { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:1px; height:auto; position:relative; flex:1 0 0px; }
+  .testimonials-text-2 { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; border-radius:0px; corner-shape:round; padding:0px; background-color:rgba(0, 0, 0, 0); margin:0px; display:revert; }
+  .testimonials-text-2-span { -webkit-font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; text-wrap:wrap; font-family:Inter, "Inter Fallback", sans-serif; font-style:normal; font-weight:500; color:rgb(84, 74, 69); font-size:12px; letter-spacing:0.96px; text-transform:none; text-decoration-line:none; text-decoration-style:solid; text-decoration-color:rgb(84, 74, 69); text-decoration-thickness:auto; text-decoration-skip-ink:auto; text-underline-offset:auto; line-height:1.5em; text-align:start; -webkit-text-stroke-width:0px; -webkit-text-stroke-color:rgb(84, 74, 69); font-feature-settings:"blwf", "cv03", "cv04", "cv09", "cv11"; font-variation-settings:normal; display:revert; }
+  .city { outline-color:initial; outline-style:none; outline-width:initial; flex-direction:column; justify-content:flex-start; display:flex; white-space-collapse:preserve; text-wrap-mode:wrap; word-break:break-word; overflow-wrap:break-word; width:100%; height:auto; position:relative; flex:0 0 auto; }
+  .testimonial-grid-div { display:none; }
+  .testimonials-client-story { display:none; }
+  .testimonials-variant-1-2 { display:none; }
+  .testimonials-five-star-rating { display:none; }
+  .testimonials-star { display:none; }
+  .testimonials-content-3 { display:none; }
+  .testimonials-the-best-nail-studio-i { display:none; }
+  .testimonials-text-3 { display:none; }
+  .testimonials-customer { display:none; }
+  .testimonials-customer-portrait { display:none; }
+  .testimonials-portrait { display:none; }
+  .testimonials-portrait-div { display:none; }
+  .testimonials-img-2 { display:none; }
+  .testimonials-dewi-s-supplied-reference-quote { display:none; }
+  .testimonials-text-4 { display:none; }
+  .testimonials-city { display:none; }
+  .testimonials-client-story-2 { display:none; }
+  .testimonials-variant-1-3 { display:none; }
+  .testimonials-five-star-rating-2 { display:none; }
+  .testimonials-star-2 { display:none; }
+  .testimonials-content-4 { display:none; }
+  .testimonials-the-best-nail-studio-i-2 { display:none; }
+  .testimonials-text-5 { display:none; }
+  .testimonials-text-5-span { display:none; }
+  .testimonials-customer-2 { display:none; }
+  .testimonials-customer-portrait-2 { display:none; }
+  .testimonials-portrait-2 { display:none; }
+  .testimonials-portrait-2-div { display:none; }
+  .testimonials-img-3 { display:none; }
+  .testimonials-dewi-s-supplied-reference-quote-2 { display:none; }
+  .testimonials-text-6 { display:none; }
+  .testimonials-text-6-span { display:none; }
+  .testimonials-city-2 { display:none; }
+  .faq { padding:48px 24px; }
+  .contact { padding:48px 24px; }
+  .contact-content { padding:24px 20px; }
+}

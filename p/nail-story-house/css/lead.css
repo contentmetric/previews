@@ -1,0 +1,58 @@
+/* Nail Story House: lead-only additions. */
+.nsh-logo { display: block; height: 70px; width: auto; max-width: none; background: rgb(252, 248, 244); border-radius: 10px; padding: 3px; box-sizing: content-box; }
+.nsh-logo-foot { height: 110px; padding: 4px; }
+.heading, .block-heading { line-height: 0; }
+.main { padding: 12px 0; }
+.block-navigation-row { height: auto; }
+.block-variant-1 { width: auto; height: auto; min-height: 0; }
+.block-nsh { position: static; transform: none; min-height: 0; height: auto; }
+.footer-content-div { width: auto; height: auto; }
+.footer-content-variant-1 { height: auto; min-height: 0; width: auto; }
+.footer-content-nsh { position: static; transform: none; min-height: 0; height: auto; }
+.nsh-stars .star { display: block; }
+.nsh-stars .star path { fill: rgb(100, 78, 67); stroke: rgb(100, 78, 67); }
+
+/* price list */
+.nsh-prices { overflow: clip; background-color: rgb(252, 248, 244); width: 100%; display: flex; flex-direction: column; align-items: center; padding: 80px 48px; }
+.nsh-prices-content { max-width: 1080px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 56px; }
+.nsh-groups { width: 100%; columns: 2; column-gap: 64px; }
+.nsh-group { break-inside: avoid; margin: 0 0 40px; }
+.nsh-group-title { font-family: "Bodoni Moda", serif; font-weight: 500; font-size: 28px; letter-spacing: -0.7px; line-height: 1.2em; color: rgb(37, 29, 27); margin: 0 0 12px; padding-bottom: 12px; border-bottom: 1px solid rgb(100, 78, 67); }
+.nsh-list { list-style: none; margin: 0; padding: 0; }
+.nsh-row { padding: 12px 0; border-bottom: 1px solid rgba(100, 78, 67, 0.18); }
+.nsh-row-main { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+.nsh-row-name { font-family: Inter, "Inter Fallback", sans-serif; font-weight: 500; font-size: 16px; letter-spacing: -0.32px; line-height: 1.4em; color: rgb(37, 29, 27); }
+.nsh-row-price { font-family: Inter, "Inter Fallback", sans-serif; font-weight: 500; font-size: 16px; letter-spacing: -0.32px; color: rgb(100, 78, 67); white-space: nowrap; }
+.nsh-row-desc { font-family: Inter, "Inter Fallback", sans-serif; font-size: 14px; line-height: 1.5em; letter-spacing: -0.28px; color: rgb(84, 74, 69); margin: 4px 0 0; }
+.nsh-prices-cta { display: flex; justify-content: center; }
+.nsh-prices-cta .primary { width: max-content; }
+
+/* reviews */
+.nsh-rgrid { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.nsh-review { margin: 0; box-sizing: border-box; width: calc((100% - 48px) / 3); background-color: rgb(240, 224, 208); border-radius: 8px; padding: 32px; display: flex; flex-direction: column; gap: 20px; }
+.nsh-stars { display: flex; gap: 2px; }
+.nsh-stars .star { width: 20px; height: 20px; }
+.nsh-quote { margin: 0; flex: 1 1 auto; font-family: Inter, "Inter Fallback", sans-serif; font-size: 16px; line-height: 1.6em; letter-spacing: -0.32px; color: rgb(37, 29, 27); }
+.nsh-who { font-family: Inter, "Inter Fallback", sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 0.28px; color: rgb(100, 78, 67); }
+
+/* contact and footer extras */
+.nsh-visit { display: inline-block; margin-top: 12px; font-size: 14px; line-height: 1.6em; }
+.nsh-note { display: inline-block; margin-top: 8px; font-size: 12px; line-height: 1.5em; opacity: 0.8; }
+.contact .primary, .hero .primary { width: max-content; }
+.block-text-9 { white-space: nowrap; }
+
+@media (max-width: 1099.98px) {
+  .nsh-review { width: calc((100% - 24px) / 2); }
+}
+@media (max-width: 809.98px) {
+  .nsh-prices { padding: 64px 24px; }
+  .nsh-groups { columns: 1; }
+  .nsh-review { width: 100%; padding: 24px; }
+  .phone { padding: 12px 24px; }
+  .variant-1 { width: auto; height: auto; min-height: 0; }
+  .nsh { position: static; transform: none; min-height: 0; height: auto; }
+  .nsh-logo { height: 58px; }
+  .nsh-logo-foot { height: 96px; }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(252, 248, 244, 0) 12%, rgba(252, 248, 244, 0.86) 30%, rgba(252, 248, 244, 0.86) 78%, rgba(252, 248, 244, 0) 94%); }
+  .hero .container { z-index: 2; }
+}

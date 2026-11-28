@@ -1,0 +1,44 @@
+/* Scalp & Soul Space preview: the page-specific layer on top of the Home of Hair base. Loaded last.
+   Palette (BRAND-TOKENS file): blush #F1E2DD (their logo background), black #000 (their logo text), rose-brown #A07068 and deep #5C3432 as accents. */
+a.ss-brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration-line: none; white-space: nowrap; }
+.ss-logo { width: 44px; height: 44px; border-radius: 50%; display: block; flex: 0 0 auto; object-fit: cover; }
+.ss-brand-foot .ss-logo { width: 56px; height: 56px; }
+.ss-logo-text { font: inherit; }
+.ss-tel { color: inherit; text-decoration-line: none; }
+.ss-tel:hover { text-decoration-line: underline; }
+.navbar-div { width: auto; overflow: visible; height: auto; flex: 0 0 auto; }
+.navbar-div-div { width: auto; flex: 0 0 auto; }
+.mobile-closed-div-div { width: auto; overflow: visible; }
+/* about values: our copy is longer than the sample text, so the cards grow instead of cutting words off */
+.about-card { height: auto; min-height: 160px; padding: 26px 0; }
+@media (max-width: 599.98px) {
+  .about-about-about-div-div-5 { flex-direction: column; align-items: stretch; gap: 16px; }
+  .about-about-about-about-div-5 { width: 100%; flex: 0 0 auto; }
+}
+.footer a { text-decoration-line: none; color: inherit; }
+.footer a:hover { text-decoration-line: underline; }
+a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
+
+/* services: six cards */
+.ss-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: 100%; box-sizing: border-box; }
+.ss-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 36px 32px 34px; background: rgb(241, 226, 221); box-sizing: border-box; min-height: 250px; }
+.ss-card-h { margin: 0; font-family: "EB Garamond", serif; font-style: italic; font-weight: 500; font-size: 28px; line-height: 1.15; color: rgb(17, 17, 11); }
+.ss-card-p { margin: 0; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.6; color: rgb(17, 17, 11); }
+.ss-link { margin-top: auto; font-family: "EB Garamond", serif; font-size: 18px; font-weight: 600; color: rgb(92, 52, 50); text-decoration-line: none; }
+.ss-link:hover { text-decoration-line: underline; }
+.ss-note { margin: 28px 0 0; width: 100%; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.6; color: rgb(17, 17, 11); }
+@media (max-width: 1199.98px) { .ss-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 809.98px) {
+  .ss-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .ss-card { min-height: 0; padding: 28px 24px 26px; }
+  .ss-logo { width: 36px; height: 36px; }
+  .ss-brand { gap: 8px; }
+}
+
+/* reviews: initial instead of a photo */
+.ss-avatar { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; background: rgb(160, 112, 104); color: #fff; font: 600 18px/1 "DM Sans", sans-serif; }
+
+/* the form has a select: match the inputs */
+.ss-select { width: 100%; }
+
+.ss-foot-note { margin: 0; padding: 18px 24px; text-align: center; font: 400 12px/1.5 "DM Sans", sans-serif; background: rgb(92, 52, 50); color: rgb(241, 226, 221); }

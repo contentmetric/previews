@@ -1,0 +1,12 @@
+/* Adora Nails & Beauty: lead-only rules on top of the base. */
+/* kept: three service cards fill one row on tablet too (the base shows two columns, which would leave one card alone) */
+@media (min-width: 810px) and (max-width: 1199px) {
+  .service-collection { grid-template-columns: repeat(3, minmax(50px, 1fr)); gap: 20px; }
+}
+/* kept: the shop name is longer than the template wordmark, so the phone header and footer name are set smaller to stay inside the screen */
+@media (max-width: 809.98px) {
+  .heading, .footer-content-heading { font-size: 22px; letter-spacing: -0.4px; }
+}
+/* kept: the base centres its short wordmark inside a 71px box; the full shop name needs the box to grow with the text */
+.navigation-row-div, .block-navigation-row-div, .footer-content-div, .variant-1, .block-variant-1, .footer-content-variant-1 { width: auto !important; }
+.brand, .block-brand, .footer-content-brand { position: relative !important; top: auto !important; left: auto !important; transform: none !important; }

@@ -1,0 +1,16 @@
+/* Cubic-E lead layer on top of the Fixy base. Only what the lead's own content needs. */
+.avatar-initial {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 100%;
+  background: rgb(140, 216, 240); color: #11191d;
+  font: 600 20px/1 "Inter", sans-serif;
+}
+/* three real service cards instead of the template's four: three columns, no orphan cell */
+@media (min-width: 810px) {
+  .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 28px; }
+}
+/* review cards: stars at the top, reviewer at the bottom, whatever the quote length */
+.reviews-default { justify-content: flex-start; }
+.review-person-0 { margin-top: auto; }
+/* cards keep their icon at the top whatever the line count */
+.benefits-default, .benefits-default-2 { justify-content: flex-start; }
