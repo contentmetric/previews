@@ -58,3 +58,8 @@ a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
   .block-div-2-ul > li:has(svg), .block-div-2-ul > li[aria-hidden="true"] { display: none !important; }
   .block-div-2, .block-div-2-div { height: auto !important; max-height: none !important; }
 }
+
+/* WhatsApp and Instagram links: at least 44px wide too on phones (QA recheck 29 Nov 2026). */
+@media (max-width: 809.98px) {
+  a[href*="wa.me"], a[href*="instagram.com"] { min-width: 44px !important; min-height: 44px !important; display: inline-flex !important; align-items: center; justify-content: center; box-sizing: border-box; }
+}
