@@ -88,3 +88,9 @@ a.hero-section-button-3, a.hero-section-button-4, a.hero-section-button-5, a.her
 @media (max-width: 809.98px) {
   a[href*="wa.me"], a[href*="instagram.com"] { min-width: 44px !important; min-height: 44px !important; display: inline-flex !important; align-items: center; justify-content: center; box-sizing: border-box; }
 }
+
+/* Phone: the brush-reveal on the hero name must never hide letters at first paint (Designer check 29 Nov 2026). */
+@media (max-width: 809.98px) {
+  .ccp-ink, .ccp-ovl, .heading.ccp-ink { clip-path: none !important; -webkit-clip-path: none !important; }
+  .ccp-ovl { display: none !important; }
+}

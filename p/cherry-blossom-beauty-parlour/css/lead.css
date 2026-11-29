@@ -168,3 +168,9 @@ footer.desktop { margin-top: -40px; z-index: 3; }
 @media (max-width: 809.98px) {
   a[href*="wa.me"], a[href*="instagram.com"] { min-width: 44px !important; min-height: 44px !important; display: inline-flex !important; align-items: center; justify-content: center; box-sizing: border-box; }
 }
+
+/* Phone header: hide the tablet-only duplicate WhatsApp icon my 44px rule had un-hidden; keep the phone one at the pill end (Designer check 29 Nov 2026). */
+@media (max-width: 809.98px) {
+  #main a.default[href*="wa.me"], #main section[name="Header"] a.default[href*="wa.me"] { display: none !important; }
+  #main a.mobile[href*="wa.me"] { flex: 0 0 44px; margin-left: auto; }
+}
