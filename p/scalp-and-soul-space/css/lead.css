@@ -55,6 +55,6 @@ a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
 @media (max-width: 809.98px) {
   .block-div-2-ul { transform: none !important; flex-wrap: wrap; justify-content: center; gap: 8px 24px; height: auto !important; max-height: none !important; padding: 16px 0 !important; }
   .block-div-2-li, .block-block-div-2-li, .block-block-div-2-li-2 { transform: none !important; }
-  .block-div-2-svg, .block-div-2-li:has(> .block-div-2-svg), .block-div-2-li[aria-hidden="true"] { display: none !important; }
+  .block-div-2-ul > li:has(svg), .block-div-2-ul > li[aria-hidden="true"] { display: none !important; }
   .block-div-2, .block-div-2-div { height: auto !important; max-height: none !important; }
 }
