@@ -146,3 +146,11 @@ a.heroslider-white p, a.heroslider-white-2 p, a.cta-section-white p { white-spac
 footer.desktop { margin-top: -40px; z-index: 3; }
 /* black (not pink) overlay so the white words on the light photo read */
 .cta-section-cta-section .overlay { background: rgba(0, 0, 0, 0.5); }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones (QA 29 Nov 2026). Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  #main a[href], #main button, #main summary, #main [role="button"] { min-height: 44px !important; }
+  #main a[href]:not(.keep-block), #main [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  #main a[href]:not(.keep-block) > * { align-self: center; }
+  #main input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), #main select, #main textarea { min-height: 44px !important; box-sizing: border-box; }
+}

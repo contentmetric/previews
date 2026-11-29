@@ -14,3 +14,11 @@
 .review-person-0 { margin-top: auto; }
 /* cards keep their icon at the top whatever the line count */
 .benefits-default, .benefits-default-2 { justify-content: flex-start; }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones (QA 29 Nov 2026). Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  body a[href], body button, body summary, body [role="button"] { min-height: 44px !important; }
+  body a[href]:not(.keep-block), body [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  body a[href]:not(.keep-block) > * { align-self: center; }
+  body input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), body select, body textarea { min-height: 44px !important; box-sizing: border-box; }
+}

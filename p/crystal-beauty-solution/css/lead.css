@@ -140,3 +140,11 @@ footer.desktop { margin-top: -40px; z-index: 3; }
 .cta-section-cta-section .overlay { background: rgba(0, 0, 0, 0.5); }
 .cd-price { margin-left: 14px; font: 400 22px/1 Fraunces, serif; color: var(--deep); white-space: nowrap; }
 .cd-h2 { text-wrap: balance; }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones (QA 29 Nov 2026). Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  #main a[href], #main button, #main summary, #main [role="button"] { min-height: 44px !important; }
+  #main a[href]:not(.keep-block), #main [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  #main a[href]:not(.keep-block) > * { align-self: center; }
+  #main input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), #main select, #main textarea { min-height: 44px !important; box-sizing: border-box; }
+}

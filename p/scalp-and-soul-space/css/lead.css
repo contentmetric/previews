@@ -42,3 +42,19 @@ a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
 .ss-select { width: 100%; }
 
 .ss-foot-note { margin: 0; padding: 18px 24px; text-align: center; font: 400 12px/1.5 "DM Sans", sans-serif; background: rgb(92, 52, 50); color: rgb(241, 226, 221); }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones (QA 29 Nov 2026). Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  body a[href], body button, body summary, body [role="button"] { min-height: 44px !important; }
+  body a[href]:not(.keep-block), body [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  body a[href]:not(.keep-block) > * { align-self: center; }
+  body input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), body select, body textarea { min-height: 44px !important; box-sizing: border-box; }
+}
+
+/* Scalp & Soul: the services strip was a sliding ticker whose items sat off-canvas on phones. Show it as a centred wrapped list instead. */
+@media (max-width: 809.98px) {
+  .block-div-2-ul { transform: none !important; flex-wrap: wrap; justify-content: center; gap: 8px 24px; height: auto !important; max-height: none !important; padding: 16px 0 !important; }
+  .block-div-2-li, .block-block-div-2-li, .block-block-div-2-li-2 { transform: none !important; }
+  .block-div-2-svg, .block-div-2-li:has(> .block-div-2-svg), .block-div-2-li[aria-hidden="true"] { display: none !important; }
+  .block-div-2, .block-div-2-div { height: auto !important; max-height: none !important; }
+}

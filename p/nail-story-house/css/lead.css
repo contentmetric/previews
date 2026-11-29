@@ -56,3 +56,11 @@
   .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(252, 248, 244, 0) 12%, rgba(252, 248, 244, 0.86) 30%, rgba(252, 248, 244, 0.86) 78%, rgba(252, 248, 244, 0) 94%); }
   .hero .container { z-index: 2; }
 }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones (QA 29 Nov 2026). Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  #main a[href], #main button, #main summary, #main [role="button"] { min-height: 44px !important; }
+  #main a[href]:not(.keep-block), #main [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  #main a[href]:not(.keep-block) > * { align-self: center; }
+  #main input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), #main select, #main textarea { min-height: 44px !important; box-sizing: border-box; }
+}
