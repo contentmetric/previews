@@ -165,3 +165,10 @@ footer.desktop { margin-top: -40px; z-index: 3; }
   #main a.default[href*="wa.me"], #main section[name="Header"] a.default[href*="wa.me"] { display: none !important; }
   #main a.mobile[href*="wa.me"] { flex: 0 0 44px; margin-left: auto; }
 }
+
+/* Phone hero: paragraph readable from first paint. Dark frosted card behind the text, white words with a shadow, no fade-in start (Designer check 29 Nov 2026). Desktop untouched. */
+@media (max-width: 809.98px) {
+  .heroslider-head { background: rgba(20, 10, 14, 0.58) !important; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-radius: 18px; padding: 18px 16px !important; box-sizing: border-box; max-width: calc(100vw - 32px); }
+  .heroslider-head p, .heroslider-head h1, .heroslider-head h2 { color: #fff !important; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55); }
+  .heroslider-head [class*="heroslider-experience"], .heroslider-btn, .heroslider-btn-2 { opacity: 1 !important; transform: none !important; }
+}
