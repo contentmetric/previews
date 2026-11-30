@@ -1,0 +1,53 @@
+/* Kamy hand CSS: the reset the reference runs on top of the browser defaults, plus the page shell. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(24, 34, 89); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+
+/* Page shell, measured on the reference: the layout root is a centred flex column (navy), min-height 900. */
+#main { position: relative; width: 100%; min-height: 900px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; background: rgb(24, 34, 89); }
+#main > main { display: contents; }
+/* The header floats over the hero (measured: absolute, top 0, full width, z-index 10) and scrolls away with the page. */
+#main > .desktop { position: absolute; top: 0; left: 0; width: 100%; z-index: 10; }
+
+/* List bullets: the reference draws them with ul > li::before (the converter keeps no pseudo content). */
+ul > li::before { content: "•"; position: absolute; inset-inline-start: 0; }
+
+/* Header menu open state (tablet and phone), measured: header grows to fit nav + phone button, navy. */
+@media (max-width: 1199.98px) {
+  #main > .desktop { overflow: clip; }
+  #main > .desktop.is-open { height: auto; background-color: rgb(24, 34, 89); }
+  #main > .desktop.is-open .links { display: flex; }
+  #main > .desktop.is-open .links-div { display: flex; }
+  #main > .desktop.is-open .text { display: block; }
+  #main > .desktop.is-open .text-a, #main > .desktop.is-open .desktop-text-a { display: inline; }
+}
+@media (max-width: 809.98px) {
+  #main > .desktop.is-open { gap: 8px; }
+  #main > .desktop.is-open .header-button { display: block; position: relative; top: auto; right: auto; width: 100%; }
+  #main > .desktop.is-open .variant-1 { display: flex; width: 100%; }
+  #main > .desktop.is-open .call-icon { display: block; }
+  #main > .desktop.is-open .phone-number { display: flex; }
+  #main > .desktop.is-open .desktop-text { display: block; }
+}
+
+/* About list (desktop): the clicked point is the dark one. */
+div[data-i] { background-color: rgba(0, 0, 0, 0); }
+div[data-i][data-on] { background-color: rgb(24, 34, 89); }
+div[data-i] [data-t], div[data-i] [data-t] span { color: rgb(24, 34, 89); }
+div[data-i] [data-d], div[data-i] [data-d] span { color: rgb(86, 97, 117); }
+div[data-i][data-on] [data-t], div[data-i][data-on] [data-t] span { color: rgb(255, 255, 255); }
+div[data-i][data-on] [data-d], div[data-i][data-on] [data-d] span { color: rgba(255, 255, 255, 0.8); }
+
+/* Hover, measured on the reference */
+a.light:hover, a.phone-light:hover, a.phone-compact-light:hover, a.hero-default:hover, a.navy:hover, a.phone-navy:hover, a.services-navy:hover, a.services-navy-2:hover { opacity: 0.9; }
+a.contact-default:hover, a.phone:hover { opacity: 0.88; }
+.contact-text-4-a, .contact-text-6-a, .contact-text-8-a, .contact-text-10-a, .services-text-a { transition: color 0.2s; }
+.contact-text-4-a:hover, .contact-text-6-a:hover, .contact-text-8-a:hover, .contact-text-10-a:hover, .services-text-a:hover { color: rgb(111, 107, 98); }
+.footer-text-4-a:hover { color: #fff; text-decoration: underline; }
+a.default:hover .pill-surface { background-color: rgba(255, 255, 255, 0.12); }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth iframe { pointer-events: none; }

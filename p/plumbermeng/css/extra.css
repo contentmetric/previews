@@ -1,0 +1,24 @@
+/* PlumberMENG additions on the kamy base. Logo is a portrait clip-art image: keep it small on a white pill. */
+.logo, .footer-logo { aspect-ratio: auto; width: auto; height: 60px; }
+.logo-div, .footer-logo-div { position: static; height: 100%; }
+.logo-div img, .footer-logo-div img { position: static; width: auto; height: 100%; background: #fff; border-radius: 8px; padding: 3px; object-fit: contain; }
+.footer-logo { height: 84px; }
+.logo-and-menu { width: auto; min-width: 105px; }
+.service-icon svg, .services-service-icon-2 svg { color: rgb(223, 125, 42); }
+.dot { background-color: #F44446; }
+
+.pm-reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; }
+.pm-quote { margin: 0; padding: 28px; background: #fff; border-radius: 16px; display: flex; flex-direction: column; gap: 16px; }
+.pm-quote blockquote { margin: 0; font-family: 'Poppins', sans-serif; font-size: 16px; line-height: 1.6; color: rgb(24, 34, 89); }
+.pm-quote figcaption { font-family: 'Readex Pro', sans-serif; font-weight: 600; font-size: 16px; color: rgb(190, 100, 24); margin-top: auto; }
+.pm-promise { margin-top: 28px; display: flex; gap: 28px; align-items: center; background: #fff; border-radius: 16px; padding: 20px; width: 100%; }
+.pm-promise img { width: 360px; max-width: 45%; height: auto; border-radius: 10px; }
+.pm-promise p { margin: 0; font-family: 'Poppins', sans-serif; font-size: 17px; line-height: 1.6; color: rgb(24, 34, 89); }
+@media (max-width: 1199.98px) { .pm-reviews { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 809.98px) {
+  .pm-reviews { grid-template-columns: 1fr; }
+  .pm-promise { flex-direction: column; align-items: flex-start; }
+  .pm-promise img { max-width: 100%; width: 100%; }
+  .logo { height: 52px; }
+  .footer-text-4-a, .contact-text-4-a, .contact-text-6-a, .contact-text-8-a, .contact-text-10-a { display: inline-flex; align-items: center; min-height: 44px; }
+}
