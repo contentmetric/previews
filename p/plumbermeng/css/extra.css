@@ -5,6 +5,9 @@
 .footer-logo { height: 84px; }
 .logo-and-menu { width: auto; min-width: 105px; }
 .service-icon svg, .services-service-icon svg, .services-service-icon-2 svg { color: rgb(223, 125, 42); }
+/* icon tiles take the card's world: orange tint on cream, soft white on the navy card */
+.service-icon, .services-service-icon { background-color: rgba(223, 125, 42, 0.14); padding: 9px; }
+.services-service-icon-2 { background-color: rgba(255, 255, 255, 0.1); padding: 9px; }
 .dot { background-color: #F44446; }
 
 .pm-reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; }
