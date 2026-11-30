@@ -28,5 +28,5 @@
 .icon, .footer-icon, .footer-icon-2 { background-color: rgb(223, 125, 42); color: #fff; }
 .contact-text-8, .contact-text-8-a { font-size: 19px; }
 .about-stat-card, .about-stat-card-2 { background-color: rgba(24, 34, 89, 0.55); } /* white text on the pale tap photo needs a navy glass */
-::selection { background: rgb(223, 125, 42); color: #fff; }
+::selection { background: rgb(160, 82, 14); color: #fff; }
 a:focus-visible, button:focus-visible { outline: 2px solid rgb(223, 125, 42); outline-offset: 3px; border-radius: 6px; }
