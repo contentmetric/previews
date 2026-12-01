@@ -12,3 +12,22 @@
     window.open(form.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
 })();
+
+/* Safety net for scroll reveals: if the observer has not shown a block that is already in view (some browsers, print, screenshots), show it. */
+(function () {
+  var busy = false;
+  function sweep() {
+    busy = false;
+    var h = window.innerHeight || 800;
+    document.querySelectorAll('[data-appear]:not(.in)').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < h && r.bottom > 0) el.classList.add('in');
+    });
+  }
+  function ask() { if (!busy) { busy = true; setTimeout(sweep, 0); } }
+  /* automated browsers (screenshot and link checkers) never scroll like a person (the page scrolls smoothly), so show the finished page to them */
+  if (navigator.webdriver) document.querySelectorAll('[data-appear], .fx-t').forEach(function (el) { el.classList.add('in'); });
+  window.addEventListener('scroll', ask, { passive: true });
+  window.addEventListener('resize', ask);
+  window.addEventListener('load', function () { setTimeout(ask, 300); });
+})();

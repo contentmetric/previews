@@ -63,3 +63,14 @@ a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
 @media (max-width: 809.98px) {
   a[href*="wa.me"], a[href*="instagram.com"] { min-width: 44px !important; min-height: 44px !important; display: inline-flex !important; align-items: center; justify-content: center; box-sizing: border-box; }
 }
+
+/* session steps: five short cards in a row */
+.ss-steps { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; box-sizing: border-box; }
+.ss-step { display: flex; flex-direction: column; gap: 10px; padding: 28px 24px 26px; background: rgb(241, 226, 221); box-sizing: border-box; }
+.ss-step .ss-card-h { font-size: 24px; }
+.ss-step-n { font: 600 14px/1 "DM Sans", sans-serif; color: rgb(92, 52, 50); letter-spacing: .08em; }
+@media (max-width: 1199.98px) { .ss-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 809.98px) { .ss-steps { grid-template-columns: minmax(0, 1fr); gap: 16px; } .ss-step { padding: 24px 22px; } }
+.ss-note + .ss-note { margin-top: 10px; }
+/* visit: the address line is longer now, keep it readable */
+.block-text-12 { overflow-wrap: anywhere; }
