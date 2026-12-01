@@ -25,8 +25,6 @@
     });
   }
   function ask() { if (!busy) { busy = true; setTimeout(sweep, 0); } }
-  /* automated browsers (screenshot and link checkers) never scroll like a person (the page scrolls smoothly), so show the finished page to them */
-  if (navigator.webdriver) document.querySelectorAll('[data-appear], .fx-t').forEach(function (el) { el.classList.add('in'); });
   window.addEventListener('scroll', ask, { passive: true });
   window.addEventListener('resize', ask);
   window.addEventListener('load', function () { setTimeout(ask, 300); });
