@@ -49,14 +49,14 @@
 
   // About: four points. Desktop shows the list, tablet and phone show one point with Previous / Next.
   const ABOUT = [
-    { img: 'img/about-1.jpg', n: '01', t: '35+ Years of Experience', d: 'Decades of professional plumbing and sanitation works behind every job.', s: '35+', c: 'Years of professional plumbing experience in Singapore' },
+    { img: 'img/about-1.jpg', n: '01', t: '25+ Years of Experience', d: 'Decades of professional plumbing and sanitation works behind every job.', s: '25+', c: 'Years of professional plumbing experience in Singapore' },
     { img: 'img/about-2.jpg', n: '02', t: 'Chokage & Leakage Specialist', d: 'Chokage clearance and leakage repair, with an extremely high success rate.', s: 'No Pay', c: 'No clear (chokes)? No (need) pay!' },
     { img: 'img/about-3.jpg', n: '03', t: 'Open 24 Hours, Every Day', d: 'Normal and emergency plumbing service, 24 hours a day, 7 days a week, 365 days a year.', s: '24/7', c: 'Normal and emergency plumbing service' },
-    { img: 'img/about-4.jpg', n: '04', t: 'Honest, Upfront Quotes', d: 'Free, non-obligatory quotations in nett prices, with no hidden costs.', s: '1 Month', c: 'Warranty on all services, plus a money-back guarantee (terms apply)' },
+    { img: 'img/about-4.jpg', n: '04', t: 'Honest, Upfront Quotes', d: 'Free, non-obligatory quotations in nett prices, with no hidden costs.', s: 'Free', c: 'Non-obligatory quotations in nett prices' },
   ];
   // text lives in an inner span when there is one, else in the element itself
   const put = (el, v) => { if (!el) return; const sp = el.querySelector('span'); (sp || el).textContent = v; };
-  const setImg = (el, a) => { if (!el) return; el.src = a.img; el.removeAttribute('srcset'); el.alt = a.t; };
+  const setImg = (el, a) => { if (!el) return; if (!el.dataset.init) { el.dataset.init = '1'; el.removeAttribute('srcset'); return; } el.src = a.img; el.removeAttribute('srcset'); el.alt = 'Sample photo: ' + a.t.toLowerCase(); };
   document.querySelectorAll('[data-about]').forEach((root) => {
     const f = (k) => root.querySelector(`[data-f="${k}"]`);
     if (root.dataset.about === 'desktop') {
