@@ -1,0 +1,150 @@
+/* Hand-written CSS: motion + interactive components. Behaviour lives in /js/site.js. */
+
+/* ---------- appear on view (decoded: opacity 0 + y, ease .16,1,.3,1, 0.8-1 s) ---------- */
+.js [data-appear] {
+  --ay: 20px; --ad: 1s;
+  opacity: 0;
+  transform: translateY(var(--ay));
+  transition: opacity var(--ad) cubic-bezier(0.16, 1, 0.3, 1), transform var(--ad) cubic-bezier(0.16, 1, 0.3, 1);
+}
+.js [data-appear][data-appear-y="16"] { --ay: 16px; --ad: 0.8s; }
+.js [data-appear][data-appear-y="24"] { --ay: 24px; }
+.js [data-appear][data-appear-y="30"] { --ay: 30px; --ad: 0.9s; }
+.js [data-appear][data-appear-y="32"] { --ay: 32px; }
+.js [data-appear][data-appear-y="40"] { --ay: 40px; }
+.js [data-appear].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-appear] { opacity: 1; transform: none; transition: none; }
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* ---------- hero slideshow (Hero Slideshow: fade 1.4 s, zoom 1.08 -> 1 over interval + fade) ---------- */
+.hs-slide { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.4s cubic-bezier(0.65, 0, 0.35, 1); }
+.hs-slide.is-on { opacity: 1; }
+.hs-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.hs-slide.zoom .hs-img { animation: hs-zoom 6.4s linear forwards; }
+@keyframes hs-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+.hs-shade-side { position: absolute; inset: 0; width: 100%; height: 100%; background: rgb(31, 28, 25); opacity: 0.92; -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 70%); mask-image: linear-gradient(90deg, #000 0%, transparent 70%); pointer-events: none; }
+.hs-shade-bottom { position: absolute; inset: 0; width: 100%; height: 100%; background: rgb(31, 28, 25); opacity: 0.55; -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 45%); mask-image: linear-gradient(0deg, #000 0%, transparent 45%); pointer-events: none; }
+.hs-dots { position: absolute; right: 32px; bottom: 32px; display: flex; gap: 6px; z-index: 2; }
+.hs-dot { font-family: sans-serif; font-size: 12px; padding: 10px; margin: -10px; border: none; background: transparent; cursor: pointer; display: flex; }
+.hs-dot-mark { width: 10px; height: 10px; background: rgb(247, 245, 240); opacity: 0.35; transition: opacity 0.3s ease; }
+.hs-dot[aria-current="true"] .hs-dot-mark { opacity: 1; }
+
+/* ---------- buttons: overlay wipes up, label and arrow change colour, arrow turns -45deg (decoded, ~0.45 s) ---------- */
+a > [class$="overlay"], a > [class$="overlay-2"], button > [class$="overlay"], button > [class$="overlay-2"] { transition: top 0.45s cubic-bezier(0.33, 0.6, 0.4, 1), height 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+a:hover > [class$="overlay"], a:hover > [class$="overlay-2"], button:hover > [class$="overlay"], button:hover > [class$="overlay-2"] { top: 0; height: 100%; }
+.desktop-cream p, .glass p, .secondary p, .cream p, .block-cream p, .block-cream-2 p { transition: color 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.desktop-cream svg, .glass svg, .secondary svg, .cream svg, .block-cream svg, .block-cream-2 svg,
+.primary svg, .services-primary svg, .stylists-primary svg { transition: transform 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.desktop-cream svg path, .glass svg path, .secondary svg path, .cream svg path, .block-cream svg path, .block-cream-2 svg path { transition: stroke 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.desktop-cream:hover svg, .glass:hover svg, .secondary:hover svg, .cream:hover svg, .block-cream:hover svg, .block-cream-2:hover svg,
+.primary:hover svg, .services-primary:hover svg, .stylists-primary:hover svg { transform: rotate(-45deg) !important; }
+.desktop-cream:hover p, .secondary:hover p, .cream:hover p, .block-cream:hover p, .block-cream-2:hover p { color: rgb(247, 245, 240); }
+.desktop-cream:hover svg path, .secondary:hover svg path, .cream:hover svg path, .block-cream:hover svg path, .block-cream-2:hover svg path { stroke: #f7f5f0; }
+.glass:hover p { color: rgb(48, 44, 40); }
+.glass:hover svg path { stroke: #302c28; }
+
+/* ---------- tickers (Ticker: moves left only while on screen; script sets the transform) ---------- */
+.service-ticker-ul, .review-ticker-ul { will-change: transform; }
+
+/* ---------- expanding gallery (Expanding Panels) ---------- */
+.studio-intro-studio-div { height: 100%; width: 100%; position: relative; display: flex; gap: 12px; }
+.studio-intro-studio-div[data-stack="1"] { height: auto; flex-direction: column; }
+.ex-panel { position: relative; display: block; overflow: hidden; border-radius: 2px; min-width: 0; height: 100%; flex: 1 1 0; text-decoration: none; color: rgb(247, 245, 240); outline: none; cursor: pointer; transition: flex-grow 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+.ex-panel.is-open { flex-grow: 2.4; }
+[data-stack="1"] > .ex-panel { height: 240px; flex: 0 0 auto; }
+.ex-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ex-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(21, 10, 8, 0.72) 100%); opacity: 0.75; transition: opacity 0.5s ease; }
+.ex-panel.is-open .ex-shade, [data-stack="1"] .ex-shade { opacity: 1; }
+.ex-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.ex-idx { font-family: "General Sans", sans-serif; font-size: 13px; font-weight: 500; line-height: 1em; letter-spacing: 0.02em; color: rgb(247, 245, 240); }
+.ex-mark { display: inline-block; width: 8px; height: 8px; margin-right: 10px; background: rgb(146, 116, 91); vertical-align: middle; }
+.ex-title { font-family: "General Sans", sans-serif; font-size: 34px; font-weight: 500; line-height: 1em; letter-spacing: -0.035em; color: rgb(247, 245, 240); white-space: nowrap; writing-mode: vertical-rl; transform: rotate(180deg); align-self: flex-start; }
+.ex-panel.is-open .ex-title, [data-stack="1"] .ex-title { writing-mode: horizontal-tb; transform: none; align-self: auto; }
+.ex-cap { font-family: "General Sans", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.5em; letter-spacing: 0; color: rgb(194, 184, 171); max-width: 320px; display: none; }
+.ex-panel.is-open .ex-cap, [data-stack="1"] .ex-cap { display: block; }
+.ex-panel.is-open .ex-cap { animation: ex-cap-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.15s backwards; }
+[data-stack="1"] .ex-cap { animation: none; }
+@keyframes ex-cap-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (max-width: 1199.98px) { .ex-title { font-size: 28px; } }
+@media (max-width: 809.98px) { .ex-title { font-size: 26px; } }
+
+/* ---------- review stage ---------- */
+.rv-sel { font-family: sans-serif; font-size: 12px; background: none; border: 0; cursor: pointer; align-items: center; width: 64px; height: 64px; display: flex; position: relative; border-radius: 100px; padding: 4px; gap: 0; place-content: center; }
+.rv-sel::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; border: 1px solid rgb(220, 210, 196); transition: border-color 0.5s ease; }
+.rv-sel.is-active::after { border: 2px solid rgb(146, 116, 91); }
+.rv-photo { overflow: clip; height: 100%; width: 1px; position: relative; border-radius: 100px; opacity: 0.5; flex: 1 0 0; transition: opacity 0.5s ease; }
+.rv-sel.is-active .rv-photo { opacity: 1; }
+.rv-photo-div { position: absolute; border-radius: inherit; inset: 0; }
+.quote-group, .client-photo { transition: opacity 0.3s ease; }
+.rv-out { opacity: 0; }
+.studio-intro-studio-div.rise .ex-panel { opacity: 0; transform: translateY(80px); }
+
+/* ---------- hero load entrance (data-load: starts once the page has painted) ---------- */
+.js [data-load] { --ly: 24px; --ld: 1s; opacity: 0; transform: translateY(var(--ly)); transition: opacity var(--ld) cubic-bezier(0.16, 1, 0.3, 1), transform var(--ld) cubic-bezier(0.16, 1, 0.3, 1); }
+.js [data-load][data-load-y="16"] { --ly: 16px; --ld: 0.8s; }
+.js [data-load][data-load-y="50"] { --ly: 50px; }
+.js [data-load].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js [data-load] { opacity: 1; transform: none; transition: none; } }
+
+/* ---------- nav: four states (closed, scrolled, open, scrolled + open) ----------
+   Decoded: scrolled once the Studio section top reaches the page top; scrolled = dark bar (#1f1c19) with tighter padding
+   (desktop 36 -> 20, phone/tablet -> 12), open = dark panel with the links and the button. Size and colour change as a spring
+   (omega 23.2/s, settles in ~0.5 s): the box height is animated by site.js and clips children that already sit at their final spot. */
+.site-nav { --spring: linear(0, 0.1154, 0.3229, 0.5191, 0.6737, 0.7854, 0.862, 0.9127, 0.9455, 0.9664, 0.9794, 0.9875, 0.9924, 0.9955, 0.9973, 0.9984, 0.999, 0.9994, 0.9997, 0.9998, 0.9999, 0.9999, 1); }
+.site-nav[data-scrolled] .phone-close, .site-nav[data-scrolled] .tablet-close, .site-nav[data-scrolled] .desktop,
+.site-nav[data-open] .phone-close, .site-nav[data-open] .tablet-close { background-color: rgb(31, 28, 25); }
+.site-nav[data-scrolled] .desktop-top-row { padding: 20px 0px; }
+.site-nav[data-scrolled] .top-row, .site-nav[data-scrolled] .tablet-close-top-row { padding-top: 12px; padding-bottom: 12px; }
+.site-nav[data-open] .top-row, .site-nav[data-open] .tablet-close-top-row { padding-bottom: 28px; }
+.nav-panel { display: none; flex-direction: column; align-items: center; gap: 24px; width: 100%; }
+.site-nav[data-open] .nav-panel, .site-nav[data-closing] .nav-panel { display: flex; }
+.nav-links { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.nav-link { display: block; padding: 12px 0; font-family: "General Sans", sans-serif; font-size: 16px; font-weight: 500; line-height: 16px; color: rgb(247, 245, 240); text-decoration: none; transition: color 0.2s cubic-bezier(0.44, 0, 0.56, 1); }
+.nav-link:hover, .text-a:hover { color: rgb(194, 184, 171); }
+.nav-book { overflow: clip; cursor: pointer; display: flex; align-items: center; justify-content: center; position: relative; height: 50px; box-sizing: border-box; padding: 16px 24px; gap: 10px; background-color: rgb(247, 245, 240); border-radius: 2px; text-decoration: none; }
+.nav-book-label { z-index: 1; font-family: "General Sans", sans-serif; font-size: 16px; font-weight: 500; line-height: 1em; color: rgb(48, 44, 40); white-space: nowrap; transition: color 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.nav-book-svg { z-index: 1; display: block; width: 18px; height: auto; aspect-ratio: 1 / 1; transition: transform 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.nav-book-svg path { transition: stroke 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.nav-book-overlay { z-index: 0; position: absolute; left: 0; top: 59px; width: 100%; height: 1%; background-color: rgb(146, 116, 91); }
+.nav-book:hover .nav-book-overlay { top: 0; height: 100%; transition: top 0.45s cubic-bezier(0.33, 0.6, 0.4, 1), height 0.45s cubic-bezier(0.33, 0.6, 0.4, 1); }
+.nav-book:hover .nav-book-label { color: rgb(247, 245, 240); }
+.nav-book:hover .nav-book-svg { transform: rotate(-45deg); }
+.nav-book:hover .nav-book-svg path { stroke: #f7f5f0; }
+
+/* ---------- services accordion: one row open at a time; each row has phone/desktop x open/closed blocks, data-acc picks the pair ---------- */
+[data-acc="open"] > .phone-closed, [data-acc="open"] > .closed, [data-acc="closed"] > .phone-open, [data-acc="closed"] > .open { display: none !important; }
+.js .ws { opacity: 0.001; transform: translateY(40px); filter: blur(8px); }
+[data-faq="open"] > .faq-closed, [data-faq="closed"] > .faq-open { display: none !important; }
+
+/* Scalp & Soul Space additions on the base template */
+
+/* brand: round lotus logo + name (nav bars and footer) */
+.logo, .tablet-close-logo, .desktop-logo, .desktop-logo-2 { aspect-ratio: auto !important; width: auto !important; height: auto !important; }
+.brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f7f5f0; }
+.brand-mark { display: block; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+.brand-name { font-family: "General Sans", sans-serif; font-weight: 500; font-size: 18px; line-height: 1.1; white-space: nowrap; }
+@media (max-width: 809.98px) { .brand-mark { width: 40px; height: 40px; } .brand-name { font-size: 17px; } }
+
+/* menu icon: both svgs are in the HTML (currentColor); the open state shows the close one */
+.menu-toggle, .tablet-close-menu-toggle { color: #f7f5f0; }
+.site-nav[data-open] .ic-menu { display: none; }
+.site-nav:not([data-open]) .ic-close { display: none; }
+
+/* services: the closing notes (no prices are published) */
+.svc-note { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; max-width: 1296px; margin: 40px auto 0; padding: 0 24px; box-sizing: border-box; }
+.svc-note-p { margin: 0; font-family: "Inter", sans-serif; font-size: 16px; line-height: 1.5; color: rgb(107, 99, 91); }
+.svc-note-link { font-family: "General Sans", sans-serif; font-weight: 500; font-size: 16px; color: rgb(92, 52, 50); text-decoration: underline; text-underline-offset: 4px; }
+
+/* booking form fields */
+.bk-select { appearance: auto; font-family: "Inter", sans-serif; font-size: 14px; color: rgb(48, 44, 40); }
+.bk-send { background-color: rgb(92, 52, 50) !important; border: 0; }
+.bk-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* reviews: names never clipped */
+.rv-sel { max-width: 100%; }
+.client-reviews .author h3, .client-reviews .author p { overflow-wrap: anywhere; }

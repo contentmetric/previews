@@ -1,17 +1,8 @@
-@font-face { font-family: "Della Respira"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/della-respira-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("../fonts/eb-garamond-500-italic.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 600; font-display: swap; src: url("../fonts/eb-garamond-600-italic.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/eb-garamond-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/instrument-sans-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/instrument-sans-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/instrument-serif-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans Variable"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/instrument-sans-variable-400-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/eb-garamond-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/eb-garamond-400-italic.woff2") format("woff2"); }
-@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/dm-sans-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/inter-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/inter-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Inter Variable"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/inter-variable-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/inter-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Switzer"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/switzer-500-normal.woff2") format("woff2"); }
+/* Self-hosted fonts, self-hosted: General Sans (400, 500, 700) and Inter 400 (latin). Same cuts the template loads. */
+@font-face { font-family: "General Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/general-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "General Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/general-sans-500.woff2") format("woff2"); }
+@font-face { font-family: "General Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/general-sans-700.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/inter-400.woff2") format("woff2"); }
+/* Fallbacks scaled to the fonts' metrics, as the template does. */
+@font-face { font-family: "General Sans Fallback"; src: local("Arial"); ascent-override: 99.89%; descent-override: 23.74%; line-gap-override: 9.89%; size-adjust: 101.11%; }
+@font-face { font-family: "Inter Fallback"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
