@@ -1,0 +1,11 @@
+/* Cool Blues lead-only fixes on top of the Airwell base */
+.stock-note { margin: 0; font: 400 13px/1.4 Inter, sans-serif; color: rgba(255, 255, 255, .9); }
+.client-info { justify-content: flex-start; place-content: flex-start; }
+.address-text { width: auto; max-width: 100%; }
+.footer-content-footer-content-text-span-3, .footer-content-text-14 { text-wrap: wrap; white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .mobile-logo a, .footer-logo { display: inline-flex; align-items: center; min-height: 44px; }
+  .how-we-work-a, .how-we-work-how-we-work-a { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-content-text-a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+  .contact-phone { min-height: 44px; }
+}

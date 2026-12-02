@@ -1,0 +1,48 @@
+/* Cool Blues hand CSS: the reset the reference runs on top of the browser defaults, plus the page shell. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(247, 248, 246); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; }
+a { color: inherit; }
+/* page shell, measured on the reference: centred flex column, clipped, at least one screen high; <main> adds no box */
+#main { position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; background: rgb(247, 248, 246); }
+#main > main { display: contents; }
+.site-header { position: relative; z-index: 10; width: 100%; }
+.scroll-header { position: fixed; top: 0; left: 0; right: 0; z-index: 8; height: 79px; transform: translateY(-150px); opacity: 0; }
+.site-footer { position: relative; width: 100%; }
+.cp-tv .cp-tv-p { display: none; }
+@media (max-width: 809.98px) {
+  .cp-tv .cp-tv-d { display: none; }
+  .cp-tv .cp-tv-p { display: inline; }
+}
+[hidden] { display: none !important; }
+/* about heading: split text, one inline-block per letter, lit by site.js while scrolling */
+.about-section-text-3 .nb { display: inline-block; white-space: nowrap; }
+.about-section-text-3 .char { display: inline-block; opacity: 0.1; }
+/* footer element (measured): flex column with its own padding, clipped */
+.site-footer { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; padding: 173px 100px 0 99px; background-color: rgb(27, 40, 48); gap: 8px; }
+.site-footer > .footer-content { width: 100%; }
+@media (max-width: 1199.98px) { .site-footer { padding: 140px 40px 0; } }
+@media (max-width: 809.98px) { .site-footer { padding: 120px 20px 0; } }
+
+/* nav link hover: text goes orange in ~150ms (decoded) */
+.nav-links a p { transition: color .15s ease-out; }
+.nav-links a:hover p { color: rgb(232, 108, 50); }
+/* quote form: white field boxes with a hairline border, and the select chevron */
+.full-name-input, .email-input, .phone-input, .service-select { background-color: rgb(255, 255, 255); }
+.full-name-input::after, .email-input::after, .phone-input::after, .service-select::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(136, 136, 136, 0.1); border-radius: 12px; pointer-events: none; }
+.service-select::before { content: ""; position: absolute; top: 0; bottom: 0; right: 0; box-sizing: content-box; width: 16px; padding-right: 16px; pointer-events: none; background-color: rgb(27, 40, 48); -webkit-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16'><path d='M 3.5 6 L 8 10.5 L 12.5 6' fill='transparent' stroke-width='1.5' stroke='rgb(153, 153, 153)' stroke-linecap='round' stroke-linejoin='round'/></svg>") 10px center / 16px no-repeat; mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16'><path d='M 3.5 6 L 8 10.5 L 12.5 6' fill='transparent' stroke-width='1.5' stroke='rgb(153, 153, 153)' stroke-linecap='round' stroke-linejoin='round'/></svg>") 10px center / 16px no-repeat; }
+@media (max-width: 1199.98px) { .site-header { position: sticky; top: 0; }  .scroll-header { display: none; } }
+
+/* the original never fires the entrance of these elements (opacity 0 for good, space kept); which ones depends on the breakpoint (measured 1440 / 1024 / 390) */
+@media (min-width: 1200px) {
+  body .reviews-mission-row, body .why-choose-us-section-text, body .how-we-work-text-3, body .pricing-eyebrow-badge, body .service-areas-eyebrow-badge, body .faq-eyebrow-badge { opacity: 0; transform: translateY(50px) scale(0.8); }
+}
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  body .why-choose-us-section-text, body .how-we-work-text-3, body .pricing-section-text-2, body .service-areas-eyebrow-badge, body .faq-eyebrow-badge { opacity: 0; transform: translateY(50px) scale(0.8); }
+}
+@media (max-width: 809.98px) {
+  body .service-areas-eyebrow-badge, body .faq-eyebrow-badge { opacity: 0; transform: translateY(50px) scale(0.8); }
+}
+/* the quote form placeholders: the original colours them 40% of the ink, the browser default is grey */
+.quote-form input::placeholder, .quote-form textarea::placeholder { color: rgba(27, 40, 48, 0.4); opacity: 1; }
