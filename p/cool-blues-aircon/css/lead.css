@@ -9,3 +9,6 @@
   .footer-content-text-a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
   .contact-phone { min-height: 44px; }
 }
+/* proposed logo image in place of the typed name (Felix, 2 Dec 2026) */
+.cb-logo { display: block; height: 48px; width: auto; }
+@media (max-width: 767px) { .cb-logo { height: 40px; } }
