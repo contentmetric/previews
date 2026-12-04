@@ -1,5 +1,5 @@
 /* 52 Design Studio lead overrides. Colours from their logo: navy #1D2935, gold #D5B879. */
-.desktop-logo { height: 44px; width: 44px; aspect-ratio: 1 / 1; }
+.desktop-logo { height: 66px; width: 66px; aspect-ratio: 1 / 1; }
 .desktop-logo-3 { height: 44px; width: 44px; aspect-ratio: 1 / 1; }
 .fd-logo { display: block; width: 100%; height: 100%; border-radius: 8px; object-fit: cover; }
 .desktop-logo-2 { gap: 14px; }
@@ -22,9 +22,11 @@ a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
 /* the template's wrappers are a fixed 100px (sized for "Submit"); let them fit "WhatsApp us" on desktop */
 @media (min-width: 810px) { .newsletter-form .desktop-actions, .newsletter-form .desktop-desktop-actions-div { width: auto; } }
 /* phone: the template leaves its tagline as unstyled black text under the button; style it so the first screen says what they do, and use a smaller logo tile */
-@media (max-width: 809px) { .text-cta-div-div { font-family: "Inter Display", sans-serif; font-size: 16px; line-height: 1.4; color: rgb(204, 204, 204); text-align: center; margin-top: 10px; } .desktop-logo { width: 36px; height: 36px; } }
+@media (max-width: 809px) { .text-cta-div-div { font-family: "Inter Display", sans-serif; font-size: 16px; line-height: 1.4; color: rgb(204, 204, 204); text-align: center; margin-top: 10px; } .desktop-logo { width: 54px; height: 54px; } }
 
 /* header bar in the logo tile's navy so the logo sits on its own colour (Felix, 4 Dec) */
 .site-header { background: #1D2935; }
 /* phone/tablet: the hero title starts at 44px, under the now-solid 64px bar; move it clear */
 @media (max-width: 809px) { .hero-heading { padding-top: 32px; } }
+/* the 66px header logo is 2px taller than the 64px bar; its edge is plain navy, so clip it to the bar */
+.site-header .logo { height: 64px; }
