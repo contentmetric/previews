@@ -33,3 +33,5 @@ section[id] { scroll-margin-top: 120px; }
 @media (max-width: 809px) { section[id] { scroll-margin-top: 88px; } }
 /* once scrolled past the hero the bar turns solid black (Felix: black bg), so the white menu words stay readable over light photos */
 .site-header .desktop.is-blur { background: #000; }
+/* phone/tablet copy of the HDB flats card (the template shows its 4th card on desktop only); hidden on desktop where the original shows */
+@media (min-width: 810px) { .fd-phone-only { display: none !important; } }
