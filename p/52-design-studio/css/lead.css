@@ -12,5 +12,7 @@
 /* footer button is a link now */
 a.fd-wa { text-decoration: none; }
 a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
+/* the template's wrappers are a fixed 100px (sized for "Submit"); let them fit "WhatsApp us" on desktop */
+@media (min-width: 810px) { .newsletter-form .desktop-actions, .newsletter-form .desktop-desktop-actions-div { width: auto; } }
 /* phone: the template leaves its tagline as unstyled black text under the button; hide it there, and use a smaller logo tile */
 @media (max-width: 809px) { .text-cta-div-div { font-size: 0; color: transparent; } .desktop-logo { width: 36px; height: 36px; } }
