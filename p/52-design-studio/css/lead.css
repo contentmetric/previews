@@ -31,3 +31,5 @@ a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
 /* menu links: land each section below the bar (native jumps, e.g. reduced motion; Lenis gets the same offset in site.js) */
 section[id] { scroll-margin-top: 120px; }
 @media (max-width: 809px) { section[id] { scroll-margin-top: 88px; } }
+/* once scrolled past the hero the bar turns solid black (Felix: black bg), so the white menu words stay readable over light photos */
+.site-header .desktop.is-blur { background: #000; }
