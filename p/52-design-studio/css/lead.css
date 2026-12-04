@@ -23,3 +23,8 @@ a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
 @media (min-width: 810px) { .newsletter-form .desktop-actions, .newsletter-form .desktop-desktop-actions-div { width: auto; } }
 /* phone: the template leaves its tagline as unstyled black text under the button; style it so the first screen says what they do, and use a smaller logo tile */
 @media (max-width: 809px) { .text-cta-div-div { font-family: "Inter Display", sans-serif; font-size: 16px; line-height: 1.4; color: rgb(204, 204, 204); text-align: center; margin-top: 10px; } .desktop-logo { width: 36px; height: 36px; } }
+
+/* header bar in the logo tile's navy so the logo sits on its own colour (Felix, 4 Dec) */
+.site-header { background: #1D2935; }
+/* phone/tablet: the hero title starts at 44px, under the now-solid 64px bar; move it clear */
+@media (max-width: 809px) { .hero-heading { padding-top: 32px; } }
