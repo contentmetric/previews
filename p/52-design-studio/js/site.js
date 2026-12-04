@@ -45,7 +45,7 @@
   if (reduced) return;
 
   // ---------- Smooth scroll ----------
-  if (window.Lenis) window.lenis = new Lenis({ smoothWheel: true, autoRaf: true, anchors: true });
+  if (window.Lenis) window.lenis = new Lenis({ smoothWheel: true, autoRaf: true, anchors: { get offset() { return -document.querySelector('.site-header').offsetHeight; } } });
 
   // ---------- Load entrance: opacity .001 -> 1, spring bounce 0, .8 s, ~0.3 s after DOM ready ----------
   const play = (el, from, delay, dur = 800) => {

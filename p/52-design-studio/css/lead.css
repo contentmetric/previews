@@ -24,7 +24,10 @@ a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
 /* phone: the template leaves its tagline as unstyled black text under the button; style it so the first screen says what they do */
 @media (max-width: 809px) { .text-cta-div-div { font-family: "Inter Display", sans-serif; font-size: 16px; line-height: 1.4; color: rgb(204, 204, 204); text-align: center; margin-top: 10px; } }
 
-/* header: navy bar behind a big gold logo (Felix, 4 Dec: option A, bigger). The hero title is pushed down to clear the taller bar. */
-.site-header { background: #1D2935; height: 120px; }
+/* header: big gold logo on the template's own see-through bar over the black hero (Felix, 4 Dec: back to black). The hero title is pushed down to clear the taller bar. */
+.site-header { height: 120px; }
 @media (min-width: 810px) { .hero-heading { padding-top: 40px; } }
 @media (max-width: 809px) { .site-header { height: 88px; } .desktop-logo { width: 72px; height: 72px; } .hero-heading { padding-top: 56px; } }
+/* menu links: land each section below the bar (native jumps, e.g. reduced motion; Lenis gets the same offset in site.js) */
+section[id] { scroll-margin-top: 120px; }
+@media (max-width: 809px) { section[id] { scroll-margin-top: 88px; } }
