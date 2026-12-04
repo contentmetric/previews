@@ -9,6 +9,11 @@
 .fd-q { margin: 0; white-space: normal; width: min(420px, 55vw); font-family: "Inter Display", sans-serif; font-size: 20px; line-height: 1.35; letter-spacing: -0.2px; color: rgb(204, 204, 204); }
 .fd-q b { display: block; margin-top: 8px; font-weight: 500; color: #D5B879; font-size: 15px; letter-spacing: 0; }
 @media (max-width: 809px) { .fd-q { font-size: 16px; } }
+/* the template's strip is a fixed 100px box sized for logos; let it grow so wrapped quotes are never cut */
+.trusted-by-trusted-by-text-div-2 { height: auto; }
+.trusted-by-trusted-section, .trusted-by-trusted-ul { height: auto; max-height: none; align-items: flex-start; }
+/* the template colours the hero tagline black at its middle breakpoint; keep it readable at every width */
+.text-cta-div-div { color: rgb(204, 204, 204); }
 .trusted-by-trusted-ul > li { flex: 0 0 auto; }
 
 /* footer button is a link now */
