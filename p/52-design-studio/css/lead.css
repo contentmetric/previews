@@ -5,8 +5,10 @@
 .desktop-logo-2 { gap: 14px; }
 
 /* reviews marquee (replaces the template's logo wall) */
-.fd-q { margin: 0; white-space: nowrap; font-family: "Inter Display", sans-serif; font-size: 20px; letter-spacing: -0.2px; color: rgb(204, 204, 204); }
-.fd-q b { font-weight: 500; color: #D5B879; font-size: 15px; letter-spacing: 0; margin-left: 6px; }
+/* each quote wraps at a fixed width so a whole quote fits inside the clear middle of the faded strip */
+.fd-q { margin: 0; white-space: normal; width: min(420px, 55vw); font-family: "Inter Display", sans-serif; font-size: 20px; line-height: 1.35; letter-spacing: -0.2px; color: rgb(204, 204, 204); }
+.fd-q b { display: block; margin-top: 8px; font-weight: 500; color: #D5B879; font-size: 15px; letter-spacing: 0; }
+@media (max-width: 809px) { .fd-q { font-size: 16px; } }
 .trusted-by-trusted-ul > li { flex: 0 0 auto; }
 
 /* footer button is a link now */
@@ -14,5 +16,5 @@ a.fd-wa { text-decoration: none; }
 a.fd-wa { padding: 0 22px; height: 40px; width: auto; white-space: nowrap; }
 /* the template's wrappers are a fixed 100px (sized for "Submit"); let them fit "WhatsApp us" on desktop */
 @media (min-width: 810px) { .newsletter-form .desktop-actions, .newsletter-form .desktop-desktop-actions-div { width: auto; } }
-/* phone: the template leaves its tagline as unstyled black text under the button; hide it there, and use a smaller logo tile */
-@media (max-width: 809px) { .text-cta-div-div { font-size: 0; color: transparent; } .desktop-logo { width: 36px; height: 36px; } }
+/* phone: the template leaves its tagline as unstyled black text under the button; style it so the first screen says what they do, and use a smaller logo tile */
+@media (max-width: 809px) { .text-cta-div-div { font-family: "Inter Display", sans-serif; font-size: 16px; line-height: 1.4; color: rgb(204, 204, 204); text-align: center; margin-top: 10px; } .desktop-logo { width: 36px; height: 36px; } }
