@@ -8,13 +8,15 @@
     return;
   }
   if (vid) {
-    var go = function () { var p = vid.play(); p && p.catch && p.catch(function () {}); }; go(); vid.addEventListener("canplay", go, { once: true });
+    var userPaused = false;
+    var go = function () { var p = vid.play(); p && p.catch && p.catch(function () {}); }; go();
+    vid.addEventListener("canplay", function () { if (!userPaused) go(); }, { once: true });
     // WCAG 2.2.2: a looping video needs a pause control
     var pb = document.createElement("button");
     pb.type = "button"; pb.className = "nja-vid-toggle"; pb.setAttribute("aria-label", "Pause background video"); pb.textContent = "Pause";
     pb.addEventListener("click", function () {
-      if (vid.paused) { go(); pb.textContent = "Pause"; pb.setAttribute("aria-label", "Pause background video"); }
-      else { vid.pause(); pb.textContent = "Play"; pb.setAttribute("aria-label", "Play background video"); }
+      if (vid.paused) { userPaused = false; go(); pb.textContent = "Pause"; pb.setAttribute("aria-label", "Pause background video"); }
+      else { userPaused = true; vid.pause(); pb.textContent = "Play"; pb.setAttribute("aria-label", "Play background video"); }
     });
     (vid.closest(".home-hero-media") || vid.parentElement).appendChild(pb);
   }
