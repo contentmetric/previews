@@ -142,7 +142,10 @@
     if (!sec || !list || !fr) return;
     sec.classList.add("nja-strip");
     var dist = function () { return Math.max(0, list.scrollWidth - fr.clientWidth); };
-    var tw = gsap.to(list, { x: function () { return -dist(); }, ease: "none", scrollTrigger: { trigger: sec, start: "top top", end: function () { return "+=" + dist(); }, pin: true, scrub: 0.6, anticipatePin: 1, invalidateOnRefresh: true } });
+    // scrub:true (Lenis already smooths) so the strip never lags the pin; 1.4x scroll length + a short rest on the last card before release
+    var tw = gsap.timeline({ scrollTrigger: { trigger: sec, start: "top top", end: function () { return "+=" + Math.round(dist() * 1.4 + innerHeight * 0.3); }, pin: true, scrub: true, anticipatePin: 1, invalidateOnRefresh: true } })
+      .to(list, { x: function () { return -dist(); }, ease: "none", duration: 1 })
+      .to({}, { duration: 0.18 });
     pin = tw.scrollTrigger;
     return function () { sec.classList.remove("nja-strip"); pin = null; };
   });
