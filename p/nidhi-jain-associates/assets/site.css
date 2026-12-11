@@ -58,3 +58,34 @@ footer .quote-eyebrow-text,footer .quote-eyebrow-label{color:var(--greige)}
 .newsletter-panel .newsletter-button .header-cta-dot{background-color:#131313}
 @media(max-width:1199.98px){.footer-email-link-large,.footer-email-label-large{font-size:26px;letter-spacing:-.8px}.material-name-wide,.material-name-wide-label{font-size:24px}}
 @media(max-width:809.98px){.footer-email-link,.footer-email-label{font-size:19px;letter-spacing:-.5px}}
+
+/* ---- Lenis (smooth scroll) ---- */
+html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}.lenis.lenis-autoToggle{transition-property:overflow;transition-duration:1ms;transition-behavior:allow-discrete}
+
+/* ---- Extra motion (GSAP + ScrollTrigger); every rule is inert unless motion-extra.js adds its class ---- */
+@keyframes nja-hold{from,to{opacity:0}}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference){
+  html:not(.nja-motion) .hero-title,html:not(.nja-motion) .home-hero-media,html:not(.nja-motion) .home-hero-headline .page-hero-eyebrow{animation:nja-hold 3s step-end}
+}
+.nja-mask{overflow:clip;padding-bottom:.2em;margin-bottom:-.2em}
+.nja-frame{overflow:clip}
+img.nja-s{scale:calc(var(--rs,1)*var(--ss,1))}
+img.page-hero-photo.nja-par{position:absolute;left:0;width:100%;top:calc(var(--p,60px)*-1);height:calc(100% + var(--p,60px)*2)}
+/* a hero video drops in here in place of the photo: <video muted autoplay loop playsinline poster="..."> */
+.home-hero-media-inner video{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+@media (min-width:1024px){
+  #projects.nja-strip{padding-top:56px;padding-bottom:56px;min-height:100vh;justify-content:center}
+  #projects.nja-strip .product-card-info-inner{min-height:44px}
+  #projects.nja-strip .about-story-frame{gap:32px}
+  #projects.nja-strip .product-list{display:flex;flex-wrap:nowrap;width:max-content;gap:24px;align-self:flex-start;will-change:transform}
+  #projects.nja-strip .product-list>div{display:contents}
+  #projects.nja-strip .product-list .category-link{flex:0 0 340px;width:340px}
+  #projects.nja-strip .product-card-link{height:clamp(400px,calc(100vh - 360px),470px)}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .header-cta-dot,.project-button-dot,.hero-collection-dot,.nf-btn-primary-dot{transition:width .25s cubic-bezier(.22,1,.36,1),background-color .25s}
+  .header-link-home-label,.header-link-about-label{background:linear-gradient(currentColor,currentColor) left 100%/0 1px no-repeat;transition:background-size .3s cubic-bezier(.22,1,.36,1)}
+  .header-link-home:hover .header-link-home-label,.header-link-about:hover .header-link-about-label{background-size:100% 1px}
+  .category-card-link-text{transition:transform .25s cubic-bezier(.22,1,.36,1)}
+  .category-link:hover .category-card-link-text{transform:translateX(4px)}
+}
