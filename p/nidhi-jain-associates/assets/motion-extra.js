@@ -7,7 +7,18 @@
     if (vid) { vid.removeAttribute("autoplay"); vid.pause(); vid.currentTime = 0; }
     return;
   }
-  if (vid) { var go = function () { var p = vid.play(); p && p.catch && p.catch(function () {}); }; go(); vid.addEventListener("canplay", go, { once: true }); }
+  if (vid) {
+    var go = function () { var p = vid.play(); p && p.catch && p.catch(function () {}); }; go(); vid.addEventListener("canplay", go, { once: true });
+    // WCAG 2.2.2: a looping video needs a pause control
+    var pb = document.createElement("button");
+    pb.type = "button"; pb.className = "nja-vid-toggle"; pb.setAttribute("aria-label", "Pause background video"); pb.textContent = "Pause";
+    pb.addEventListener("click", function () {
+      if (vid.paused) { go(); pb.textContent = "Pause"; pb.setAttribute("aria-label", "Pause background video"); }
+      else { vid.pause(); pb.textContent = "Play"; pb.setAttribute("aria-label", "Play background video"); }
+    });
+    (vid.closest(".home-hero-media") || vid.parentElement).appendChild(pb);
+  }
+  var late = performance.now() > 2800; // the CSS hold already revealed the hero; don't hide it again
   if (!window.gsap || !window.ScrollTrigger) return;
   var gsap = window.gsap, ST = window.ScrollTrigger;
   gsap.registerPlugin(ST); if (window.SplitText) gsap.registerPlugin(window.SplitText);
@@ -60,13 +71,13 @@
   mm.add("(prefers-reduced-motion: no-preference)", function () {
     /* 1. Hero headline: words rise inside a line mask, 60 ms apart */
     var h1 = q(".hero-title");
-    if (h1 && window.SplitText) {
+    if (h1 && window.SplitText && !late) {
       SplitText.create(h1, { type: "lines,words", autoSplit: true, onSplit: function (self) {
         maskLines(self);
         return gsap.from(self.words, { yPercent: 115, duration: 0.9, ease: ease, stagger: 0.06, delay: 0.35, clearProps: "transform" });
       } });
     }
-    gsap.from(".home-hero-headline .page-hero-eyebrow", { opacity: 0, duration: 0.8, delay: 0.2, clearProps: "opacity" });
+    if (!late) gsap.from(".home-hero-headline .page-hero-eyebrow", { opacity: 0, duration: 0.8, delay: 0.2, clearProps: "opacity" });
 
     /* 2. Section headings reveal line by line; the rest of each heading block just fades in */
     heads.forEach(function (box) {
@@ -82,7 +93,7 @@
     /* 3. Hero photo frame grows from inset to full-bleed over the first 60% of a viewport; image counter-scales */
     var media = q(".home-hero-media"), frame = q(".home-hero-frame"), inner = q(".home-hero-media-inner");
     if (media && frame && inner) {
-      gsap.from(media, { opacity: 0, y: 30, duration: 0.9, delay: 0.2, ease: ease, clearProps: "opacity,transform" });
+      if (!late) gsap.from(media, { opacity: 0, y: 30, duration: 0.9, delay: 0.2, ease: ease, clearProps: "opacity,transform" });
       var tl = gsap.timeline({ scrollTrigger: { trigger: ".home-hero", start: "top top", end: "+=60%", scrub: 0.6, invalidateOnRefresh: true } });
       tl.fromTo(media, { width: function () { return frame.clientWidth; }, marginLeft: 0, borderRadius: 4 },
         { width: function () { return doc.clientWidth; }, marginLeft: function () { return -frame.getBoundingClientRect().left; }, borderRadius: 0, ease: "none" }, 0)
@@ -90,7 +101,7 @@
     }
 
     /* 4. Photos: clip reveal on enter (once), and a gentle scrubbed drift on the big ones */
-    var P = window.innerWidth < 768 ? 30 : 60;
+    var P = function () { return window.innerWidth < 768 ? 30 : 60; };
     var drift = qa(".home-intro-large-inner img, .craft-photo-inner img, .project-list-section img, .stories-section img");
     qa("img.page-hero-photo, img.hero-card-photo").forEach(function (im) {
       if (im.closest(".home-hero, .testimonial-photo, #projects, .material-thumb") || im.offsetWidth < 200 || im.offsetHeight < 140) return;
@@ -103,9 +114,10 @@
         gsap.fromTo(im, { "--rs": 1.12 }, { "--rs": 1, duration: 1.4, ease: "power3.out", clearProps: "--rs", scrollTrigger: st });
       }
       if (drift.indexOf(im) > -1) {
-        im.classList.add("nja-par"); im.style.setProperty("--p", P + "px");
-        var sc = { trigger: fr, start: "top bottom", end: "bottom top", scrub: true };
-        gsap.fromTo(im, { y: -P }, { y: P, ease: "none", scrollTrigger: sc });
+        im.classList.add("nja-par"); im.style.setProperty("--p", P() + "px");
+        var sc = { trigger: fr, start: "top bottom", end: "bottom top", scrub: true, invalidateOnRefresh: true,
+          onRefresh: function () { im.style.setProperty("--p", P() + "px"); } };
+        gsap.fromTo(im, { y: function () { return -P(); } }, { y: P, ease: "none", scrollTrigger: sc });
         if (im.closest(".founder-section")) gsap.fromTo(im, { "--ss": 1 }, { "--ss": 1.08, ease: "none", scrollTrigger: sc });
       }
     });
@@ -122,7 +134,8 @@
   });
 
   /* Desktop: pinned horizontal strip for the projects; phone/tablet: normal grid, staggered rows */
-  mm.add("(min-width: 1024px) and (prefers-reduced-motion: no-preference)", function () {
+  // touch tablets get the grid: native momentum scroll makes a pin jump on iOS
+  mm.add("(min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)", function () {
     var sec = q("#projects"), list = q("#projects .product-list"), fr = q("#projects .about-story-frame");
     if (!sec || !list || !fr) return;
     sec.classList.add("nja-strip");
@@ -131,7 +144,7 @@
     pin = tw.scrollTrigger;
     return function () { sec.classList.remove("nja-strip"); pin = null; };
   });
-  mm.add("(max-width: 1023.98px) and (prefers-reduced-motion: no-preference)", function () {
+  mm.add("(prefers-reduced-motion: no-preference) and (max-width: 1023.98px), (prefers-reduced-motion: no-preference) and (hover: none), (prefers-reduced-motion: no-preference) and (pointer: coarse)", function () {
     var items = qa("#projects .loop-row");
     gsap.set(items, { opacity: 0, y: 32 });
     ST.batch(items, { start: "top 90%", once: true, onEnter: function (b) {

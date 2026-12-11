@@ -89,3 +89,8 @@ img.page-hero-photo.nja-par{position:absolute;left:0;width:100%;top:calc(var(--p
   .category-card-link-text{transition:transform .25s cubic-bezier(.22,1,.36,1)}
   .category-link:hover .category-card-link-text{transform:translateX(4px)}
 }
+
+/* hero video pause control (WCAG 2.2.2) */
+.nja-vid-toggle{position:absolute;top:16px;left:16px;z-index:3;padding:6px 12px;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(19,19,19,.45);color:#fff;font:500 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .25s}
+.nja-vid-toggle:hover{background:rgba(19,19,19,.7)}
+.nja-vid-toggle:focus-visible{outline:2px solid #C0B7B6;outline-offset:2px}
