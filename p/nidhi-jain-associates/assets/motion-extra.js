@@ -143,7 +143,7 @@
     sec.classList.add("nja-strip");
     var dist = function () { return Math.max(0, list.scrollWidth - fr.clientWidth); };
     // scrub:true (Lenis already smooths) so the strip never lags the pin; 1.4x scroll length + a short rest on the last card before release
-    var tw = gsap.timeline({ scrollTrigger: { trigger: sec, start: "top top", end: function () { return "+=" + (dist() ? Math.round(dist() * 1.4 + innerHeight * 0.3) : 0); }, pin: true, scrub: true, anticipatePin: 1, invalidateOnRefresh: true } })
+    var tw = gsap.timeline({ scrollTrigger: { trigger: sec, start: "top top", end: function () { return "+=" + (dist() ? Math.round(dist() * 1.4 + innerHeight * 0.3) : 0); }, pin: true, pinSpacing: true, refreshPriority: 1, scrub: true, anticipatePin: 1, invalidateOnRefresh: true } })
       .to(list, { x: function () { return -dist(); }, ease: "none", duration: 1 })
       .to({}, { duration: 0.18 });
     pin = tw.scrollTrigger;
