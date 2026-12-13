@@ -1,0 +1,25 @@
+/* Handyman Job Portal: lead-only additions on top of the handyman lead base (logo, service lists, sample-photo note, blue accents). */
+.hjp-logo { display: block; flex: 0 0 auto; max-width: none; aspect-ratio: 443 / 471; }
+.hjp-logo-head { height: 76px; width: 71px; }
+.hjp-logo-foot { height: 96px; width: 90px; }
+@media (max-width: 809.98px) { .hjp-logo-head { height: 64px; width: 60px; } .hjp-logo-foot { height: 84px; width: 79px; } }
+
+.hjp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.hjp-list li { position: relative; padding-left: 22px; font: 400 17px/1.5 Inter, sans-serif; color: rgb(23, 32, 52); }
+.hjp-list li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 9px; height: 9px; border-radius: 99px; background: #3787B9; }
+.hjp-card-link { margin: 16px 0 0; font: 600 16px/1.4 Inter, sans-serif; }
+.hjp-card-link a { color: #B95B27; text-decoration: underline; text-underline-offset: 3px; }
+.hjp-card-link a:hover { color: #172034; }
+
+.review-quote-0 .services-heading { margin: 0 0 12px; }
+.hjp-sample-note { opacity: .7; }
+.footer-legal .copyright { display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between; width: 100%; }
+
+/* blue from the logo on the small labels */
+.benefits-text-span, .services-text-span, .why-us-text-span, .how-it-works-text-2 { color: #3787B9; }
+
+/* where-we-work cards: icon on top, text from the top (the template card had stars and a person row) */
+.reviews-default { justify-content: flex-start; }
+.hjp-where-icon { width: 64px; height: 64px; border-radius: 50%; background: #E48A3E; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.hjp-where-icon svg { width: 30px; height: 30px; }
+@media (max-width: 809.98px) { .reviews-default { min-height: 0; } }
