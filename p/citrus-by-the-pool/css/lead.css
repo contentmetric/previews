@@ -1,0 +1,45 @@
+/* Citrus By The Pool: lead-only rules on top of the Cafe & Brunch base. Palette from their site: deep teal, cream, button teal. */
+:root { --c-teal: #2c4f52; --c-cream: #e6deca; --c-btn: #486464; }
+
+/* their real logo, on a white chip so the black script shows as is */
+.logo-chip { display: inline-flex; align-items: center; background: #fff; border-radius: 12px; padding: 4px 12px; line-height: 0; box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+.logo-chip img { display: block; height: 44px; width: auto; }
+.mp-logo { display: inline-flex; }
+.mp-logo .logo-chip img { height: 52px; }
+
+/* italic serif lowercase labels, as on their site */
+.about-text, .our-gallery-text, .our-gallery-text-2, .visit-text-2, .visit-heading-3, .block-text-12 {
+  font-family: "Cormorant Italic", Georgia, "Times New Roman", serif; font-style: italic; font-weight: 600; text-transform: lowercase; letter-spacing: 0; font-size: 22px; line-height: 1.1em;
+}
+
+/* menu rows: prices like $15.90 are wider than the template's 43px box; long dish names may wrap */
+.menu-menu-mobile-div-div-2, .menu-menu-default-div-div-2 { width: auto; min-width: 43px; padding-left: 8px; }
+.menu-menu-mobile-div-div, .menu-menu-default-div-div { overflow: visible; }
+.menu-heading-2, .menu-heading-4 { white-space: normal; text-align: left; }
+.menu-menu-mobile-div-div, .menu-menu-default-div-div { place-content: flex-start; justify-content: flex-start; }
+.menu-menu-default-div-div { width: auto; flex: 1 1 0; min-width: 0; }
+.menu-title, .menu-title-2 { width: 100%; }
+
+/* promotions */
+.promos { width: 100%; box-sizing: border-box; align-self: stretch; background: var(--c-teal); color: var(--c-cream); padding: 96px 40px; }
+.promos-inner { max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.promos .about-text { color: var(--c-cream); }
+.promos-heading { font-family: "Londrina Solid", sans-serif; font-weight: 400; font-size: 72px; line-height: 1; margin: 0; text-align: center; color: var(--c-cream); }
+.promos-grid { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; width: 100%; }
+.promos-card { background: var(--c-cream); color: var(--c-teal); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.promos-title { font-family: "Londrina Solid", sans-serif; font-weight: 400; font-size: 30px; line-height: 1.05; margin: 0; }
+.promos-text { font-family: "Instrument Sans", sans-serif; font-size: 16px; line-height: 1.4; margin: 0; }
+@media (max-width: 809.98px) {
+  /* footer: the real address and the two contact lines are longer than the template's, so stack them */
+  .block-block-block-block-div { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .block-block-block-block-div-2 { align-items: flex-start; }
+  .block-block-block-tablet-div-2 { gap: 24px; justify-content: flex-start; }
+  /* the about photo strip is a swipe strip in the template at this width; here it also scrolls by itself like the larger sizes, so show its hidden copy and make all photos the same size */
+  .about-images-ul-li { display: revert; }
+  .about-image, .about-image-2, .about-image-3, .about-image-4, .about-image-5, .about-image-6, .about-image-7 { display: revert; height: 200px; width: auto; aspect-ratio: 1.5; }
+  .about-image-5-div, .about-image-6-div, .about-image-7-div { display: revert; }
+  .about-img-2 { display: block; object-fit: contain; }
+  .promos { padding: 64px 16px; }
+  .promos-heading { font-size: 48px; }
+  .logo-chip img { height: 36px; }
+}

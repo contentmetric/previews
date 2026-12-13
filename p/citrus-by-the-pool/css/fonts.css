@@ -1,0 +1,11 @@
+/* Cafe base fonts, self-hosted (Londrina Solid / Londrina Shadow / Gaegu / Instrument Sans). */
+@font-face { font-family: "Londrina Solid"; font-style: normal; font-weight: 300; font-display: swap; src: url("../fonts/londrina-solid-300.woff2") format("woff2"); }
+@font-face { font-family: "Londrina Solid"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/londrina-solid-400.woff2") format("woff2"); }
+@font-face { font-family: "Londrina Solid"; font-style: normal; font-weight: 900; font-display: swap; src: url("../fonts/londrina-solid-900.woff2") format("woff2"); }
+@font-face { font-family: "Londrina Shadow"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/londrina-shadow-400.woff2") format("woff2"); }
+@font-face { font-family: "Gaegu"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/gaegu-700.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/instrument-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/instrument-sans-500.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/instrument-sans-700.woff2") format("woff2"); }
+
+@font-face { font-family: "Cormorant Italic"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("../fonts/cormorant-italic-latin.woff2") format("woff2"); }

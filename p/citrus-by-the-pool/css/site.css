@@ -1,0 +1,23 @@
+/* Cafe base hand CSS: the reset the reference runs on top of the browser defaults, plus the page shell. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(230, 222, 202); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+html { scroll-padding-top: 52px; }
+@media (max-width: 1199.98px) { html { scroll-padding-top: 48px; } }
+@media (max-width: 809.98px) { html { scroll-padding-top: 0; } }
+
+/* Page shell, measured on the reference: the layout root is a centred flex column, clipped, min-height 100vh. */
+#main { position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; background: rgb(230, 222, 202); }
+#main > main { position: relative; width: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; overflow: clip; }
+#main > footer { width: 100%; }
+
+/* Per-breakpoint text variants (the converter emits .cp-tv where the copy's text differs by breakpoint). */
+.cp-tv .cp-tv-p { display: none; }
+@media (max-width: 809.98px) {
+  .cp-tv .cp-tv-d { display: none; }
+  .cp-tv .cp-tv-p { display: inline; }
+}
+/* The header floats over the page, as on the reference (fixed wrapper, 68px, z-index 10). */
+#main > .navigation { position: fixed; top: 0; left: 0; z-index: 10; }

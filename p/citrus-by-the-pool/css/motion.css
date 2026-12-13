@@ -1,0 +1,146 @@
+/* Cafe base motion + menu panel (hand CSS, loads after the generated sheets).
+   Decoded from the original: spring 1 s (bounce 0) as a linear() easing, hero scale 1.07 -> 1 (1.8 s), appear y 40,
+   header solid after the hero, menu panel sweep (1 s), roll links, floating images, button fill (0.38 s). */
+:root {
+  --spring-1: linear(0, 0.011, 0.0399, 0.0811, 0.1305, 0.1849, 0.2418, 0.2993, 0.3561, 0.4111, 0.4637, 0.5134, 0.56, 0.6032, 0.6432, 0.6799, 0.7135, 0.7441, 0.7718, 0.7969, 0.8194, 0.8397, 0.858, 0.8743, 0.8888, 0.9018, 0.9133, 0.9236, 0.9327, 0.9408, 0.9479, 0.9543, 0.9598, 0.9648, 0.9691, 0.9729, 0.9763, 0.9792, 0.9818, 0.9841, 0.9861, 0.9879, 0.9894, 0.9908, 0.9919, 0.993, 0.9939, 0.9947, 0.9953, 0.9959, 0.9965, 0.9969, 0.9973, 0.9977, 0.998, 0.9982, 0.9985, 0.9987, 0.9988, 1);
+  --spring-1-2: linear(0, 0.0063, 0.0231, 0.0481, 0.0794, 0.1155, 0.155, 0.1967, 0.2398, 0.2836, 0.3275, 0.3711, 0.4141, 0.4562, 0.4971, 0.5367, 0.5749, 0.6116, 0.6467, 0.6803, 0.7123, 0.7428, 0.7717, 0.799, 0.8248, 0.8491, 0.8719, 0.8934, 0.9134, 0.9322, 0.9497, 0.966, 0.9811, 0.9951, 1);
+}
+@media (prefers-reduced-motion: reduce) { :root { --spring-1: linear(0, 1); --spring-1-2: linear(0, 1); } }
+
+/* ---------- load entrance (header + hero content drop in, hero photo settles) ---------- */
+.js .navigation { opacity: 0.001; transform: translateY(-20px); }
+.js .hero-content { opacity: 0.001; transform: translateY(-20px); }
+.js .hero .image { transform: scale(1.07); }
+.js.ready .navigation, .js.ready .hero-content {
+  opacity: 1; transform: none;
+  transition: opacity 1s var(--spring-1) 0.3s, transform 1s var(--spring-1) 0.3s, background-color 0.3s ease;
+}
+.js.ready .hero .image { transform: none; transition: transform 1.8s cubic-bezier(0.22, 1, 0.36, 1); }
+
+/* ---------- appear on view ---------- */
+.js [data-appear] { opacity: 0; transform: translateY(40px); }
+.js [data-appear].in { opacity: 1; transform: none; transition: opacity 1s var(--spring-1) var(--d, 0.3s), transform 1s var(--spring-1) var(--d, 0.3s); }
+
+/* ---------- header: transparent over the hero, cream after it ---------- */
+.navigation { transition: background-color 0.3s ease; }
+.navigation .heading, .navigation .text, .navigation .text-a, .navigation .light-menu-div-div { transition: color 0.3s ease, background-color 0.3s ease, width 0.3s cubic-bezier(0.44, 0, 0.56, 1); }
+.navigation.is-solid { background-color: rgb(230, 222, 202); }
+.navigation.is-solid .heading, .navigation.is-solid .text, .navigation.is-solid .text-a { color: rgb(44, 79, 82); }
+.navigation.is-solid .light-menu-div-div { background-color: rgb(44, 79, 82); }
+button.light-menu { background: none; border: 0; margin: 0; font: inherit; color: inherit; }
+.light-menu-div-div { display: block; }
+.light-menu-div { display: flex; }
+.light-menu:hover .light-menu-div:first-child { justify-content: flex-end; }
+.light-menu:hover .light-menu-div:last-child { justify-content: flex-start; }
+.light-menu:hover .light-menu-div:first-child .light-menu-div-div, .light-menu:hover .light-menu-div:last-child .light-menu-div-div { width: 16px; }
+.light-menu:focus-visible, .mp-close:focus-visible, .mp-link:focus-visible, .mp-cta:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* ---------- buttons: fill sweeps in from the arrow square, arrow straightens (0.38 s) ---------- */
+.button-bg, .visit-button-bg, .about-button-bg { transition: width 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9), right 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.hero-button-arrow-svg, .about-button-arrow-svg { transition: transform 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.hero-text-4, .visit-text-4, .about-text-3 { transition: color 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.hero-dark:hover .button-bg, .visit-dark:hover .visit-button-bg, .about-light:hover .about-button-bg { width: 100%; right: 0; }
+.hero-dark:hover svg, .visit-dark:hover svg, .about-light:hover svg { transform: none !important; }
+.hero-dark:hover .hero-text-4, .visit-dark:hover .visit-text-4 { color: rgb(44, 79, 82); }
+.about-light:hover .about-text-3 { color: rgb(230, 222, 202); }
+
+/* ---------- menu card photo grows a hair on hover ---------- */
+.menu-items-a .default-div-div-div, .menu-items-a .mobile-div-div-div { transition: transform 0.25s cubic-bezier(0.25, 0.1, 0.25, 1); }
+.menu-items-a-div:hover .default-div-div-div, .menu-items-a-div:hover .mobile-div-div-div { transform: scale(1.02); }
+
+/* ---------- tickers ---------- */
+[data-ticker] { will-change: transform; }
+
+/* ---------- menu panel ---------- */
+html.menu-open { overflow: hidden; }
+.menu-panel { position: fixed; inset: 0; z-index: 30; background: rgb(230, 222, 202); overflow: hidden; transform-origin: 50% 50%; will-change: transform; color: rgb(44, 79, 82); }
+.menu-panel[hidden] { display: none; }
+.mp-content { box-sizing: border-box; height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding: 16px 48px 0; transform-origin: 50% 50%; }
+.mp-top { display: flex; align-items: center; justify-content: space-between; height: 36px; flex: none; }
+.mp-logo { font: 400 20px/24px "Londrina Solid", sans-serif; color: inherit; text-decoration: none; white-space: nowrap; }
+.mp-close { position: relative; width: 40px; height: 32px; padding: 0; margin: 0; border: 0; background: none; cursor: pointer; color: inherit; }
+.mp-close span { position: absolute; left: 50%; top: 50%; width: 32px; height: 4px; margin: -2px 0 0 -16px; background: currentColor; }
+.mp-close span:first-child { transform: rotate(45deg); }
+.mp-close span:last-child { transform: rotate(-45deg); }
+.mp-body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 32px; padding: 48px 0 32px; }
+.mp-links { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
+.mp-link { display: block; height: 108px; overflow: hidden; color: inherit; text-decoration: none; }
+.mp-roll { display: flex; flex-direction: column; transition: transform 0.4s cubic-bezier(0.25, 1.5, 0.5, 1); }
+.mp-word { display: block; font: 900 120px/108px "Londrina Solid", sans-serif; white-space: nowrap; }
+.mp-link:hover .mp-roll, .mp-link:focus-visible .mp-roll { transform: translateY(-108px); }
+.mp-img { position: absolute; z-index: 1; pointer-events: none; opacity: 0; transform: scale(0.7) rotate(0deg); transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.3s, transform 1s cubic-bezier(0.4, 0, 0.2, 1) 0.25s; }
+.mp-img-1 { left: 60px; top: 137px; width: 256px; height: 271px; }
+.mp-img-2 { right: 55px; top: 363px; width: 205px; height: 221px; --rot: 2deg; transition-delay: 0.45s, 0.4s; }
+.mp-img-1 { --rot: -5deg; }
+.mp-bob { width: 100%; height: 100%; overflow: hidden; }
+.mp-bob img { width: 100%; height: 100%; object-fit: cover; }
+.menu-panel.is-open .mp-img { opacity: 1; transform: scale(1) rotate(var(--rot)); }
+.menu-panel.is-open .mp-bob { animation: mp-bob 4s ease-in-out infinite; }
+.menu-panel.is-open .mp-img-2 .mp-bob { animation-delay: 0.5s; }
+.mp-img .mp-bob { margin: 0; }
+@keyframes mp-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.mp-tab-img, .mp-social { display: none; }
+.mp-foot { flex: none; display: flex; align-items: flex-end; justify-content: space-between; height: 58px; }
+.mp-loc, .mp-hours { flex: 1; }
+.mp-hours { text-align: right; }
+.mp-btn { flex: none; }
+.mp-small { margin: 0; white-space: pre-wrap; font: 300 14px/1.2 "Londrina Solid", sans-serif; }
+.mp-small a { color: inherit; text-decoration: none; }
+.mp-small:first-child { margin-bottom: 8px; }
+.mp-cta { position: relative; display: flex; align-items: center; gap: 24px; height: 40px; padding: 0 0 0 16px; box-sizing: border-box; overflow: hidden; border-radius: 2px; color: rgb(44, 79, 82); text-decoration: none; }
+.mp-cta::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; border: 1px solid rgb(44, 79, 82); }
+.mp-cta-title { position: relative; z-index: 2; font: 400 16px/1.4em "Londrina Solid", sans-serif; white-space: nowrap; transition: color 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.mp-cta-arrow { position: relative; z-index: 1; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: rgb(44, 79, 82); }
+.mp-cta-arrow svg { width: 24px; height: 24px; transform: rotate(-45deg); transition: transform 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.mp-cta::before { content: ""; position: absolute; z-index: 0; top: 0; bottom: 0; right: 4px; width: 40px; background: rgb(44, 79, 82); transition: width 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9), right 0.38s cubic-bezier(0.6, 0.1, 0.9, 0.9); }
+.mp-cta:hover::before { width: 100%; right: 0; }
+.mp-cta:hover .mp-cta-title { color: rgb(230, 222, 202); }
+.mp-cta:hover .mp-cta-arrow svg { transform: none; }
+
+@media (max-width: 1199.98px) {
+  .mp-content { padding: 16px 24px 0; }
+  .mp-top { height: 32px; }
+  .mp-body { flex-direction: row; gap: 32px; padding: 48px 0 48px; }
+  .mp-links { flex: 1 1 0; align-items: flex-start; }
+  .mp-img { display: none; }
+  .mp-link { height: 58px; }
+  .mp-word { font: 400 64px/57.6px "Londrina Solid", sans-serif; letter-spacing: -0.02em; }
+  .mp-word + .mp-word { display: none; }
+  .mp-link:hover .mp-roll, .mp-link:focus-visible .mp-roll { transform: none; }
+  .mp-foot { flex: 1 1 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto auto; grid-template-areas: "img img" ". ." "btn btn" "hours loc"; column-gap: 24px; row-gap: 0; align-content: stretch; height: auto; }
+  .mp-tab-img { display: block; grid-area: img; height: 360px; }
+  .mp-tab-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .mp-btn { margin-bottom: 43px; }
+  .mp-loc { grid-area: loc; text-align: right; }
+  .mp-hours { grid-area: hours; text-align: right; }
+  .mp-btn { grid-area: btn; justify-self: end; }
+}
+@media (max-width: 809.98px) {
+  .mp-content { padding: 16px 16px 0; gap: 32px; }
+  .mp-body { flex-direction: column; gap: 40px; padding: 0 0 65px; }
+  .mp-links { flex: 1; gap: 24px; justify-content: flex-start; }
+  .mp-link { height: 43px; }
+  .mp-word { font-size: 48px; line-height: 43.2px; }
+  .mp-tab-img { display: none; }
+  .mp-foot { flex: none; grid-template-rows: auto; grid-template-areas: "btn btn" "hours loc" "soc soc"; column-gap: 24px; row-gap: 0; align-content: start; height: auto; }
+  .mp-btn { margin-bottom: 33px; }
+  .mp-hours, .mp-loc { margin-bottom: 18px; }
+  .mp-social { display: block; grid-area: soc; }
+  .mp-soc-row { display: flex; gap: 8px; margin-top: 8px; }
+  .mp-soc { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; box-sizing: border-box; border: 1px solid rgb(44, 79, 82); }
+  .mp-soc svg { width: 16px; height: 16px; }
+  .mp-loc, .mp-hours { text-align: left; }
+  .mp-btn { justify-self: start; }
+}
+/* ---------- footer wordmark + marquee lists ---------- */
+.ticker-word { font-family: "Londrina Shadow", sans-serif; font-size: 187.918px; letter-spacing: -0.02em; line-height: 0.9em; color: rgb(230, 222, 202); white-space: pre; margin: 0; font-weight: 400; }
+.block-block-desktop-ul foreignObject, .block-block-tablet-ul foreignObject { overflow: visible; }
+.block-block-desktop-ul, .block-block-tablet-ul { gap: 8px; }
+.block-block-desktop-li, .block-block-tablet-li { width: 100% !important; flex: none; }
+.heading-content.spring-pre { opacity: 0; transform: scale(0.8); }
+.heading-content.spring-in { opacity: 1; transform: none; transition: opacity 1.2s var(--spring-1), transform 1.2s var(--spring-1); }
+@media (prefers-reduced-motion: reduce) {
+  .js .navigation, .js .hero-content, .js [data-appear] { opacity: 1; transform: none; }
+  .js .hero .image { transform: none; }
+  .menu-panel.is-open .mp-bob { animation: none; }
+}
