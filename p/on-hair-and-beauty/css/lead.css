@@ -1,0 +1,66 @@
+/* ON Hair & Beauty preview: the page-specific layer on top of the template base. Loaded last.
+   Palette sampled from their logo (BRAND-TOKENS note): cream #FDF6F3, rose #D48D81, grey #4D4B45; derived: blush #F5E1DC, deep rose #9A5A50 for small text on cream. */
+a.oh-brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration-line: none; white-space: nowrap; }
+.oh-logo { width: 56px; height: 56px; display: block; flex: 0 0 auto; object-fit: contain; border-radius: 10px; }
+.oh-brand-foot .oh-logo { width: 112px; height: 112px; border-radius: 14px; }
+a.oh-brand-foot { flex-direction: column; align-items: flex-start; gap: 12px; }
+.oh-logo-text { font: inherit; }
+.oh-tel { color: inherit; text-decoration-line: none; cursor: pointer; }
+.oh-tel:hover { text-decoration-line: underline; }
+.navbar-div { width: auto; overflow: visible; height: auto; flex: 0 0 auto; }
+.navbar-div-div { width: auto; flex: 0 0 auto; }
+.mobile-closed-div-div { width: auto; overflow: visible; }
+/* about values: our copy is longer than the sample text, so the cards grow instead of cutting words off */
+.about-card { height: auto; min-height: 160px; padding: 26px 0; }
+@media (max-width: 599.98px) {
+  .about-about-about-div-div-5 { flex-direction: column; align-items: stretch; gap: 16px; }
+  .about-about-about-about-div-5 { width: 100%; flex: 0 0 auto; }
+}
+.footer a { text-decoration-line: none; color: inherit; }
+.footer a:hover { text-decoration-line: underline; }
+a.mm-book, a.block-navbar-div-a, .buttons-a { text-decoration-line: none; }
+
+/* services: nine cards with their "from" prices */
+.oh-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: 100%; box-sizing: border-box; }
+.oh-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 32px 30px 30px; background: rgb(245, 225, 220); box-sizing: border-box; min-height: 210px; }
+.oh-card-h { margin: 0; font-family: "EB Garamond", serif; font-style: italic; font-weight: 500; font-size: 28px; line-height: 1.15; color: rgb(52, 50, 46); }
+.oh-card-p { margin: 0; font-family: "DM Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; color: rgb(52, 50, 46); }
+.oh-link { margin-top: auto; font-family: "EB Garamond", serif; font-size: 18px; font-weight: 600; color: rgb(154, 90, 80); text-decoration-line: none; }
+.oh-link:hover { text-decoration-line: underline; }
+.oh-note { margin: 28px 0 0; width: 100%; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.6; color: rgb(52, 50, 46); }
+@media (max-width: 1199.98px) { .oh-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 809.98px) {
+  .oh-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .oh-card { min-height: 0; padding: 26px 22px 24px; }
+  .oh-logo { width: 52px; height: 52px; }
+  .oh-brand { gap: 8px; }
+}
+
+/* shop-front photo: show the whole cropped picture instead of a 202px strip */
+.block-block-text-div { min-height: 0; aspect-ratio: 1408 / 768; }
+.block-img { object-position: center; }
+
+.oh-select { width: 100%; }
+
+.oh-foot-note { margin: 0; padding: 18px 24px; text-align: center; font: 400 13px/1.5 "DM Sans", sans-serif; background: rgb(52, 50, 46); color: rgb(245, 225, 220); }
+
+/* --- tap targets: every tappable thing is at least 44px tall on phones. Desktop untouched. --- */
+@media (max-width: 809.98px) {
+  body a[href], body button, body summary, body [role="button"] { min-height: 44px !important; }
+  body a[href]:not(.keep-block), body [role="button"] { display: inline-flex !important; align-items: center; box-sizing: border-box; }
+  body a[href]:not(.keep-block) > * { align-self: center; }
+  body input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), body select, body textarea { min-height: 44px !important; box-sizing: border-box; }
+}
+
+/* the services strip is a sliding ticker whose items sat off-canvas on phones: show it as a centred wrapped list instead */
+@media (max-width: 809.98px) {
+  .block-div-2-ul { transform: none !important; flex-wrap: wrap; justify-content: center; gap: 8px 24px; height: auto !important; max-height: none !important; padding: 16px 0 !important; }
+  .block-div-2-li, .block-block-div-2-li, .block-block-div-2-li-2 { transform: none !important; }
+  .block-div-2-ul > li:has(svg), .block-div-2-ul > li[aria-hidden="true"] { display: none !important; }
+  .block-div-2, .block-div-2-div { height: auto !important; max-height: none !important; }
+}
+
+/* WhatsApp links: at least 44px wide too on phones */
+@media (max-width: 809.98px) {
+  a[href*="wa.me"] { min-width: 44px !important; min-height: 44px !important; display: inline-flex !important; align-items: center; justify-content: center; box-sizing: border-box; }
+}
