@@ -42,4 +42,6 @@
   .promos { padding: 64px 16px; }
   .promos-heading { font-size: 48px; }
   .logo-chip img { height: 36px; }
+  /* footer nav tap targets: at least 32px tall */
+  .block-block-tablet-div-div a.variant-1 { min-height: 32px; align-items: center; }
 }
