@@ -1,0 +1,94 @@
+/* ---------- motion (decoded from the copy; see BUILD.md) ---------- */
+:root {
+  /* spring bounce 0, 0.9 s (appear on view) */
+  --spring: linear(0, 0.011, 0.0399, 0.0811, 0.1305, 0.1849, 0.2418, 0.2993, 0.3561, 0.4111, 0.4637, 0.5134, 0.56, 0.6032, 0.6432, 0.6799, 0.7135, 0.7441, 0.7718, 0.7969, 0.8194, 0.8397, 0.858, 0.8743, 0.8888, 0.9018, 0.9133, 0.9236, 0.9327, 0.9408, 0.9479, 0.9543, 0.9598, 0.9648, 0.9691, 0.9729, 0.9763, 0.9792, 0.9818, 0.9841, 0.9861, 0.9879, 0.9894, 0.9908, 0.9919, 0.993, 0.9939, 0.9947, 0.9953, 0.9959, 0.9965, 0.9969, 0.9973, 0.9977, 0.998, 0.9982, 0.9985, 0.9987, 0.9988, 1);
+  /* spring bounce 0.2, 0.45 s (hover lifts, photo zoom, arrow turn) */
+  --spring-hover: linear(0, 0.0107, 0.0395, 0.0818, 0.1338, 0.1924, 0.255, 0.3193, 0.3837, 0.4469, 0.5078, 0.5656, 0.6199, 0.6702, 0.7164, 0.7585, 0.7964, 0.8303, 0.8604, 0.8868, 0.9099, 0.9298, 0.9468, 0.9613, 0.9734, 0.9834, 0.9916, 0.9982, 1.0035, 1.0075, 1.0105, 1.0126, 1.014, 1.0148, 1.0151, 1.0151, 1.0147, 1.0142, 1.0134, 1.0126, 1.0116, 1.0107, 1.0097, 1.0087, 1.0078, 1.0069, 1.006, 1.0053, 1.0045, 1.0039, 1.0033, 1.0027, 1.0023, 1.0018, 1.0015, 1.0012, 1.0009, 1.0007, 1.0005, 1);
+}
+
+/* Appear on view: start states (data-appear = delay s; -y / -x px offset, -dur s, -amount in site.js) */
+.js [data-appear] {
+  opacity: 0;
+  translate: var(--ax, 0px) var(--ay, 24px);
+  scale: var(--as, 1);
+  transition: opacity var(--ad, 0.9s) var(--spring), translate var(--ad, 0.9s) var(--spring), scale var(--ad, 0.9s) var(--spring);
+  will-change: translate, opacity;
+}
+.js [data-appear].in { opacity: 1; translate: none; scale: none; }
+[data-appear-y="0"] { --ay: 0px; }
+[data-appear-scale="0.94"] { --as: 0.94; }
+[data-appear-y="12"] { --ay: 12px; }
+[data-appear-y="14"] { --ay: 14px; }
+[data-appear-y="16"] { --ay: 16px; }
+[data-appear-y="18"] { --ay: 18px; }
+[data-appear-y="24"] { --ay: 24px; }
+[data-appear-y="30"] { --ay: 30px; }
+[data-appear-y="36"] { --ay: 36px; }
+[data-appear-y="40"] { --ay: 40px; }
+[data-appear-y="60"] { --ay: 60px; }
+[data-appear-dur="1.2"] { --ad: 1.2s; }
+/* hero words: each word is its own appear (opacity, rise, blur 8 px to 0) */
+.heading [data-appear] { display: inline-block; }
+.js [data-appear][data-appear-blur] { filter: blur(var(--ab, 8px)); transition: opacity var(--ad, 0.9s) var(--spring), translate var(--ad, 0.9s) var(--spring), scale var(--ad, 0.9s) var(--spring), filter var(--ad, 0.9s) var(--spring); }
+.js [data-appear][data-appear-blur].in { filter: blur(0); }
+[data-appear-y="20"] { --ay: 20px; }
+[data-appear-y="22"] { --ay: 22px; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-appear] { translate: none; scale: none; transition: opacity 0.2s linear; }
+}
+
+/* Hover: colours ease in about 0.15 s, lifts and zooms use the bounce-0.2 spring (0.45 s) */
+.default, .small, .primary, .secondary, .block-primary, .block-secondary, .footer-primary, .footer-light, .block-dark, .phone-link,
+.call-card-link, .back-link, .newer-link, .older-link, .featured-card-link, .footer-footer-2, .block-default, .block-arrow-3 {
+  transition: background-color 0.15s ease-out, box-shadow 0.25s ease-out, transform 0.45s var(--spring-hover), padding 0.2s ease-out;
+}
+.footer-text-5, .footer-text-5-span { transition: color 0.15s ease-out; }
+.image, .block-arrow-3 svg { transition: transform 0.45s var(--spring-hover); }
+.read-more { transition: gap 0.45s var(--spring-hover); }
+.block-img, .image-div { backface-visibility: hidden; }
+
+.default:hover { background-color: rgb(250, 240, 236); }
+.small:hover, .primary:hover, .block-primary:hover, .footer-primary:hover { background-color: rgb(190, 44, 62); }
+.secondary:hover, .block-secondary:hover { background-color: rgb(255, 255, 255); }
+.block-dark:hover { background-color: rgb(112, 16, 80); }
+.footer-light:hover { background-color: rgb(232, 216, 250); }
+.call-card-link:hover { background-color: rgb(112, 16, 80); transform: translateY(-2px); }
+.service-card .block-default:hover, .journal-card .block-default:hover { background-color: rgb(255, 255, 255); box-shadow: rgba(48, 48, 48, 0.35) 0 24px 48px -24px; }
+.service-card .block-default:hover .image, .journal-card .block-default:hover .image { transform: scale(1.06); }
+.service-card .block-default:hover .block-arrow-3 { background-color: rgb(224, 64, 80); }
+.service-card .block-default:hover .block-arrow-3 svg { transform: rotate(45deg); }
+.journal-card .block-default:hover .read-more { gap: 14px; }
+.featured-card-link:hover { background-color: rgb(255, 255, 255); transform: translateY(-4px); }
+.back-link:hover { background-color: rgb(255, 255, 255); transform: translateX(-3px); }
+.newer-link:hover, .older-link:hover { background-color: rgb(255, 255, 255); transform: translateY(-3px); }
+.footer-footer-2:hover { padding-left: 6px; }
+.footer-footer-2:hover .footer-text-5, .footer-footer-2:hover .footer-text-5-span { color: rgb(250, 240, 236); }
+
+/* Loops measured on the copy: sine ease in and out, per frame over 16 s */
+@keyframes cc-pulse { 0%, 100% { opacity: 1; scale: 1; } 50% { opacity: 0.35; scale: 0.7; } }
+@keyframes cc-bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+@keyframes cc-tilt { 0%, 100% { rotate: -6deg; } 50% { rotate: -2deg; } }
+@keyframes cc-spin { to { rotate: 360deg; } }
+.dot, .block-dot-4, .block-dot-6 { animation: cc-pulse 2.4s cubic-bezier(0.37, 0, 0.63, 1) 0.1s infinite; }
+.walk-in-badge { animation: cc-bob 5.2s cubic-bezier(0.37, 0, 0.63, 1) 0.2s infinite; }
+@media (min-width: 1200px) { .no-cages-sticker { animation: cc-tilt 6.5s cubic-bezier(0.37, 0, 0.63, 1) infinite; } }
+.seal { animation: cc-spin 24s linear infinite; }
+.spinning-seal-the-0 { animation: cc-spin 18s linear infinite; }
+.seal-div { animation: cc-spin 24s linear infinite reverse; }
+.spinning-seal-the-div { animation: cc-spin 18s linear infinite reverse; }
+@media (prefers-reduced-motion: reduce) {
+  .dot, .block-dot-4, .block-dot-6, .walk-in-badge, .no-cages-sticker, .seal, .seal-div, .spinning-seal-the-0, .spinning-seal-the-div { animation: none; }
+}
+
+/* Tickers: rings driven by site.js; the capture's frozen offsets are gone */
+.ticker-ul, .reviews-cms-ticker-ul { will-change: transform; }
+
+/* Phone menu: closed the nav is 72 px tall and clips the panel; open it grows (spring in site.js), links and actions centre */
+.menu-icon-x { display: none; }
+@media (max-width: 809.98px) {
+  .desktop.is-open { height: auto; }
+  .desktop.is-open .links { align-items: center; gap: 12px; }
+  .desktop.is-open .actions { align-items: center; }
+  .desktop.is-open .menu-icon { display: none; }
+  .desktop.is-open .menu-icon-x { display: block; width: 22px; height: auto; aspect-ratio: 1 / 1; position: relative; flex: 0 0 auto; }
+}

@@ -1,0 +1,20 @@
+/* Calm Coat hand CSS: the reset the reference runs on top of the browser defaults, plus the page shell (measured on the copy). */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: sans-serif; font-size: 12px; background: rgb(250, 240, 236); color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+
+/* Layout root: a centred flex column at least 900px tall; the header is fixed inside it. */
+#main { position: relative; width: 100%; min-height: 900px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; overflow: clip; background: rgb(250, 240, 236); }
+#main > main { position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+
+/* Per-breakpoint text variants (the converter emits .cp-tv where the copy's text differs by breakpoint). */
+.cp-tv .cp-tv-p { display: none; }
+@media (max-width: 809.98px) {
+  .cp-tv .cp-tv-d { display: none; }
+  .cp-tv .cp-tv-p { display: inline; }
+}
+
+/* Footer wordmark: fit-to-width svg title; its text style was measured on the copy (16px in svg units, 700, -0.04em, line 0.9). */
+.footer-wordmark p { margin: 0; font-family: "Archivo", sans-serif; font-weight: 700; font-size: 16px; line-height: 0.9em; letter-spacing: -0.04em; text-align: center; color: rgb(112, 16, 80); white-space: nowrap; }
