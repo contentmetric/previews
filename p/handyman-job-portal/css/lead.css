@@ -23,3 +23,6 @@
 .hjp-where-icon { width: 64px; height: 64px; border-radius: 50%; background: #E48A3E; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
 .hjp-where-icon svg { width: 30px; height: 30px; }
 @media (max-width: 809.98px) { .reviews-default { min-height: 0; } }
+
+/* mobile hero: keep the new photo face in frame (14 Dec 2026) */
+@media (max-width: 809.98px) { .hero-photo-div img { object-position: 76% 33.5% !important; } }
