@@ -29,6 +29,8 @@
 .promos-card { background: var(--c-cream); color: var(--c-teal); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
 .promos-title { font-family: "Londrina Solid", sans-serif; font-weight: 400; font-size: 30px; line-height: 1.05; margin: 0; }
 .promos-text { font-family: "Instrument Sans", sans-serif; font-size: 16px; line-height: 1.4; margin: 0; }
+/* footer nav tap targets at desktop: at least 32px tall */
+.block-block-desktop-div-div a.block-variant-1, .block-block-tablet-div-div a.variant-1 { min-height: 32px; align-items: center; }
 @media (max-width: 809.98px) {
   /* footer: the real address and the two contact lines are longer than the template's, so stack them */
   .block-block-block-block-div { flex-direction: column; align-items: flex-start; gap: 12px; }
