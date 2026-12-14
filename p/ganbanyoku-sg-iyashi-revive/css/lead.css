@@ -1,0 +1,116 @@
+/* Ganbanyoku SG | Iyashi Revive preview: the page-specific layer on top of the template base. Loaded last.
+   Palette (BRAND-TOKENS file): ink #3a2a1e, olive #8aa660 (deepened to #5f7a3c for buttons and small text), blossom pink #f4a7b9, background #faf6f1. */
+:root { --ink: #3a2a1e; --olive: #8aa660; --deep: #5f7a3c; --pink: #f4a7b9; --blush: #fbe9ee; --cream: #faf6f1; --sand: #f0e9de; --line: #e6dccd; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* --- 1. header logo: the lead's own logo on a light pill ------------------------------------------ */
+a.mobile-light, a.light, a.default-light { align-items: center; justify-content: center; min-height: 44px; }
+img.cd-logo { display: block; height: 46px; width: auto; max-width: none; background: var(--cream); border-radius: 14px; padding: 4px 10px; box-sizing: content-box; }
+@media (max-width: 809.98px) { img.cd-logo { height: 34px; } }
+a.cd-btn, a.primary, a.heroslider-white, a.heroslider-white-2, a.cta-section-white, a.default-default-2, a.drawer-cta { text-decoration-line: none; }
+a.mobile, a.default { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.nav a.menu, .default-default-2 { min-height: 32px; display: inline-flex; align-items: center; }
+.drawer-item a { display: flex; align-items: center; min-height: 44px; }
+
+/* --- 2. shared bits ---------------------------------------------------------------------------- */
+.cd-wrap { width: 100%; max-width: 1410px; padding: 0 20px; margin: 0 auto; box-sizing: border-box; }
+.cd-kicker { margin: 0 0 14px; font: 600 14px/1.1 Figtree, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--deep); }
+.cd-kicker-sm { margin-top: 8px; }
+.cd-h2 { margin: 0; font: 400 52px/1.1 Fraunces, serif; letter-spacing: -0.01em; color: var(--ink); }
+.cd-h4 { margin: 0 0 8px; font: 400 24px/1.2 Fraunces, serif; color: var(--ink); }
+.cd-lead { margin: 18px 0 0; max-width: 620px; font: 400 17px/1.7 Figtree, sans-serif; color: var(--ink); }
+.cd-text { margin: 0; font: 400 15px/1.73 Figtree, sans-serif; color: var(--ink); }
+.cd-note { margin: 22px 0 0; font: 400 13px/1.5 Figtree, sans-serif; color: var(--ink); opacity: 0.75; }
+.cd-btn {
+  display: inline-flex; align-items: center; gap: 12px; align-self: flex-start; padding: 0 26px; height: 50px; border-radius: 120px; box-sizing: border-box;
+  background: var(--deep); color: #fff; font: 500 15px/1 Figtree, sans-serif; cursor: pointer; white-space: nowrap;
+  transition: background-color 0.3s ease-in-out;
+}
+.cd-btn:hover { background: var(--ink); }
+.cd-btn svg { flex: 0 0 auto; }
+.cd-link { display: inline-flex; align-items: center; min-height: 32px; font: 500 15px/1.3 Figtree, sans-serif; color: var(--deep); text-decoration: underline; text-underline-offset: 3px; }
+.cd-link:hover { color: var(--ink); }
+.cd-head { margin-bottom: 56px; }
+.cd-head-center { text-align: center; }
+.cd-head-center .cd-lead { margin-left: auto; margin-right: auto; }
+
+/* --- 3. about: photo + words + stones ---------------------------------------------------------------- */
+.cd-about { width: 100%; background: #fff; padding: 110px 0; }
+.cd-split { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 80px; align-items: start; }
+.cd-split-img { position: sticky; top: 100px; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 5; }
+.cd-split-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cd-split-copy .cd-head { margin-bottom: 30px; }
+.cd-stones { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.cd-stone { padding: 12px 20px; border-radius: 100px; background: var(--blush); font: 500 15px/1.2 Figtree, sans-serif; color: var(--ink); }
+
+/* --- 4. services: eight cards ------------------------------------------------------------------------ */
+.cd-services { width: 100%; background: var(--cream); padding: 110px 0; }
+.cd-sgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.cd-scard { display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 30px 26px 28px; box-sizing: border-box; }
+.cd-dur { margin: 0 0 14px; padding: 6px 12px; border-radius: 100px; background: var(--blush); font: 600 12px/1.2 Figtree, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); }
+.cd-scard .cd-h4 { font-size: 22px; min-height: 2.4em; }
+.cd-price { margin: 6px 0 12px; font: 400 30px/1.1 Fraunces, serif; color: var(--deep); }
+.cd-scard .cd-text { margin-bottom: 20px; font-size: 14px; }
+.cd-scard .cd-btn { margin-top: auto; height: 46px; padding: 0 20px; }
+.cd-scard .cd-text + .cd-btn, .cd-scard .cd-price + .cd-btn { margin-top: auto; }
+
+/* --- 5. visit ----------------------------------------------------------------------------------- */
+.cd-visit { width: 100%; background: var(--sand); padding: 110px 0; }
+.cd-visit .cd-head { margin-bottom: 44px; }
+.cd-vgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.cd-vcard { display: flex; flex-direction: column; align-items: flex-start; gap: 0; background: #fff; border-radius: 24px; padding: 34px 34px 36px; box-sizing: border-box; }
+.cd-vcard .cd-text { margin-bottom: 22px; font-size: 16px; }
+.cd-vcard .cd-btn { margin-bottom: 8px; }
+.cd-vcard:last-child .cd-text { margin-bottom: 0; }
+
+/* --- 6. footer: light, so the logo reads --------------------------------------------------------- */
+footer.desktop, section.div > footer { background: var(--sand); color: var(--ink); }
+.cd-foot { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; width: 100%; padding: 90px 0 70px; }
+.cd-foot-brand { display: flex; align-items: center; gap: 28px; text-decoration: none; color: var(--ink); }
+.cd-foot-brand img { width: 220px; height: auto; display: block; flex: 0 0 auto; }
+.cd-foot-name { display: flex; flex-direction: column; font: 400 34px/1.1 Fraunces, serif; color: var(--ink); }
+.cd-foot-name small { margin-top: 8px; font: 500 12px/1.3 Figtree, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.8; }
+.cd-foot-text { margin: 0; max-width: 640px; font: 400 16px/1.7 Figtree, sans-serif; color: var(--ink); }
+.cd-foot-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 6px 0 0; padding: 0; list-style: none; }
+.cd-foot-links a { display: inline-flex; align-items: center; min-height: 32px; font: 400 15px/1.4 Figtree, sans-serif; color: var(--ink); text-decoration: none; }
+.cd-foot-links a:hover { color: var(--deep); text-decoration: underline; }
+.cd-foot-note { margin: 0; font: 400 13px/1.5 Figtree, sans-serif; color: var(--ink); opacity: 0.75; }
+footer p, footer a { color: var(--ink); }
+footer .cd-btn { color: #fff; }
+
+/* --- 7. the call-to-action band grows with its words ----- */
+.cta-section-cta-section { height: auto; min-height: max(60vh, 480px); padding: 0; }
+.cta-section-container-2 { height: auto; flex: 0 0 auto; padding-bottom: 40px; }
+@media (max-width: 1199.98px) { .cta-section-cta-section { height: auto; min-height: max(50vh, 460px); padding: 0; } }
+.heroslider-text-2, .heroslider-text { max-width: 760px; margin-left: auto; margin-right: auto; text-wrap: balance; }
+
+/* --- 8. tablet and phone ------------------------------------------------------------------------ */
+@media (max-width: 1199.98px) {
+  .cd-about, .cd-services, .cd-visit { padding: 90px 0; }
+  .cd-h2 { font-size: 44px; }
+  .cd-split { gap: 48px; }
+  .cd-sgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cd-vgrid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 809.98px) {
+  .cd-about, .cd-services, .cd-visit { padding: 64px 0; }
+  .cd-h2 { font-size: 34px; }
+  .cd-head { margin-bottom: 36px; }
+  .cd-split { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .cd-split-img { position: static; aspect-ratio: 3 / 2; }
+  .cd-sgrid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .cd-scard .cd-h4 { min-height: 0; }
+  .cd-vcard { padding: 28px 24px 30px; }
+  .cd-btn { height: auto; min-height: 48px; padding: 12px 22px; line-height: 1.25; white-space: normal; }
+  .cd-foot { padding: 60px 0 40px; }
+  .cd-foot-brand { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .cd-foot-brand img { width: 180px; }
+  .cd-foot-name { font-size: 26px; }
+}
+a.heroslider-white, a.heroslider-white-2, a.cta-section-white, a.primary { width: max-content; max-width: 100%; }
+a.heroslider-white p, a.heroslider-white-2 p, a.cta-section-white p { white-space: nowrap; }
+#main > main { padding-bottom: 0; }
+footer.desktop { margin-top: -40px; z-index: 3; }
+.cta-section-cta-section .overlay { background: rgba(0, 0, 0, 0.5); }
+footer .block-text-6, footer [class*="block-text"] { color: var(--ink) !important; opacity: 0.8; }
