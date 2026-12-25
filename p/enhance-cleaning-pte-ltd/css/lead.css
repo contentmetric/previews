@@ -35,6 +35,8 @@ html{scroll-behavior:smooth}
 .ec-card--wide .ec-card-b{justify-content:center;padding:36px}
 .ec-card--wide p{flex:none}
 .ec-note{text-align:center;font-size:14px;margin:28px 0 0;color:var(--tx)}
+.ec-note--photo{text-align:left;margin-top:12px}
+.ec-note--hero{position:absolute;top:100%;left:0;margin-top:12px;text-align:left;font-family:Outfit,sans-serif;line-height:1.4}
 /* prices */
 .ec-prices{background:var(--forest);color:var(--cream)}
 .ec-prices .ec-head h2{color:var(--cream)}
